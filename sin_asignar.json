@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:33:39.747355+00:00",
+  "generated_at": "2026-12-04T20:33:49.892802+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -922,6 +922,16 @@
       "count": 4
     },
     {
+      "empresa_id": "1777",
+      "nombre_empresa": "EXELTIS S A S",
+      "rut": "9007164524",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
+      "count": 4
+    },
+    {
       "empresa_id": "106",
       "nombre_empresa": "DOTS SAS",
       "rut": "9008443137",
@@ -1752,19 +1762,19 @@
       "count": 2
     },
     {
-      "empresa_id": "1777",
-      "nombre_empresa": "EXELTIS S A S",
-      "rut": "9007164524",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
-      "count": 2
-    },
-    {
       "empresa_id": "1794",
       "nombre_empresa": "VEOLIA AGUAS DEL NORTE DE SANTANDER S.A.S. E.S.P",
       "rut": "9020732753",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
+      "empresa_id": "1776",
+      "nombre_empresa": "AQUAOCCIDENTE S.A. E.S.P",
+      "rut": "9006517528",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
