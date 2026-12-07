@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:22:24.223445+00:00",
+  "generated_at": "2026-12-07T12:56:40.791422+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -69,54 +69,54 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 5,
-          "tickets_mensual": 366.46,
-          "tickets_exec": 73.29,
+          "tickets_mensual": 366.85,
+          "tickets_exec": 73.37,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 87.6,
-          "total_clientes": 438,
+          "clientes_exec": 87.8,
+          "total_clientes": 439,
           "usuarios_total": 100749.0,
           "usuarios_exec": 20149.8,
           "ejecutivos_detalle": [
             {
               "nombre": "Santiago Cuellar",
               "correo": "scuellar@apprecio.com",
-              "tickets_mensual": 106.58,
+              "tickets_mensual": 106.63,
               "reuniones_mensual": 0,
-              "total_clientes": 93.4,
+              "total_clientes": 93.6,
               "usuarios_total": 36823.0
             },
             {
               "nombre": "Roberto Molina",
               "correo": "rmolina@apprecio.com",
-              "tickets_mensual": 91.58,
+              "tickets_mensual": 91.63,
               "reuniones_mensual": 0,
-              "total_clientes": 92.4,
+              "total_clientes": 92.6,
               "usuarios_total": 31194.0
             },
             {
               "nombre": "Sharon Hernandez",
               "correo": "shernandez@apprecio.com",
-              "tickets_mensual": 89.89,
+              "tickets_mensual": 89.94,
               "reuniones_mensual": 0,
-              "total_clientes": 77.4,
+              "total_clientes": 77.6,
               "usuarios_total": 20528.0
             },
             {
               "nombre": "Andersson Leon",
               "correo": "aleon@apprecio.com",
-              "tickets_mensual": 40.12,
+              "tickets_mensual": 40.32,
               "reuniones_mensual": 0,
-              "total_clientes": 91.4,
+              "total_clientes": 91.6,
               "usuarios_total": 8561.0
             },
             {
               "nombre": "Felipe Ospina",
               "correo": "fospina@apprecio.com",
-              "tickets_mensual": 38.28,
+              "tickets_mensual": 38.32,
               "reuniones_mensual": 0,
-              "total_clientes": 85.4,
+              "total_clientes": 85.6,
               "usuarios_total": 3643.0
             }
           ]
@@ -407,8 +407,8 @@
   },
   "meta": {
     "reuniones_sin_match": 1,
-    "tickets_sin_asignar": 1296,
-    "tickets_redistribuidos": 1133,
+    "tickets_sin_asignar": 1299,
+    "tickets_redistribuidos": 1136,
     "tickets_excluidos": 163,
     "usuarios_sin_asignar": 213,
     "usuarios_redistribuidos": 194,

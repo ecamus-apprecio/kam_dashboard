@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:22:24.223445+00:00",
+  "generated_at": "2026-12-07T12:56:40.791422+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -1128,6 +1128,16 @@
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
+      "empresa_id": "1558",
+      "nombre_empresa": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA",
+      "rut": "26430439",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 3
     },
@@ -2642,16 +2652,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1558",
-      "nombre_empresa": "UNIVERSIDAD INTERNACIONAL DE LA RIOJA",
-      "rut": "26430439",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1326",
       "nombre_empresa": "UT OUTSOURCING TECNOLOGICO 2026",
       "rut": "9020144314",
@@ -3105,6 +3105,16 @@
       "empresa_id": "1796",
       "nombre_empresa": "MENTALWORK SAS",
       "rut": "9020249681",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1723",
+      "nombre_empresa": "FUNDACION SERGIO DAVID URREGO REYES",
+      "rut": "9009570011",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
