@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:11:05.628198+00:00",
+  "generated_at": "2026-12-07T02:22:24.223445+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -69,15 +69,15 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 5,
-          "tickets_mensual": 366.77,
-          "tickets_exec": 73.35,
+          "tickets_mensual": 366.46,
+          "tickets_exec": 73.29,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
           "clientes_exec": 87.6,
           "total_clientes": 438,
-          "usuarios_total": 100847.0,
-          "usuarios_exec": 20169.4,
+          "usuarios_total": 100749.0,
+          "usuarios_exec": 20149.8,
           "ejecutivos_detalle": [
             {
               "nombre": "Santiago Cuellar",
@@ -85,7 +85,7 @@
               "tickets_mensual": 106.58,
               "reuniones_mensual": 0,
               "total_clientes": 93.4,
-              "usuarios_total": 36805.0
+              "usuarios_total": 36823.0
             },
             {
               "nombre": "Roberto Molina",
@@ -93,15 +93,15 @@
               "tickets_mensual": 91.58,
               "reuniones_mensual": 0,
               "total_clientes": 92.4,
-              "usuarios_total": 31195.0
+              "usuarios_total": 31194.0
             },
             {
               "nombre": "Sharon Hernandez",
               "correo": "shernandez@apprecio.com",
-              "tickets_mensual": 90.2,
+              "tickets_mensual": 89.89,
               "reuniones_mensual": 0,
               "total_clientes": 77.4,
-              "usuarios_total": 20643.0
+              "usuarios_total": 20528.0
             },
             {
               "nombre": "Andersson Leon",
@@ -159,8 +159,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 71.0,
           "total_clientes": 142,
-          "usuarios_total": 29932.0,
-          "usuarios_exec": 14966.0,
+          "usuarios_total": 29930.0,
+          "usuarios_exec": 14965.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
@@ -168,7 +168,7 @@
               "tickets_mensual": 45.46,
               "reuniones_mensual": 0,
               "total_clientes": 96.5,
-              "usuarios_total": 8321.0
+              "usuarios_total": 8320.0
             },
             {
               "nombre": "Magda Sernaque",
@@ -314,8 +314,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 111.0,
           "total_clientes": 111,
-          "usuarios_total": 11633.0,
-          "usuarios_exec": 11633.0,
+          "usuarios_total": 11608.0,
+          "usuarios_exec": 11608.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Paula Montoya",
@@ -323,7 +323,7 @@
               "tickets_mensual": 73.62,
               "reuniones_mensual": 0,
               "total_clientes": 111.0,
-              "usuarios_total": 11633.0
+              "usuarios_total": 11608.0
             }
           ]
         },
@@ -382,8 +382,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 42.0,
           "total_clientes": 42,
-          "usuarios_total": 8134.0,
-          "usuarios_exec": 8134.0,
+          "usuarios_total": 8131.0,
+          "usuarios_exec": 8131.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Joao Guerra",
