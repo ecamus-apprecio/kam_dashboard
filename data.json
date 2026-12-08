@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:56:40.791422+00:00",
+  "generated_at": "2026-12-08T04:08:42.349188+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -14,54 +14,54 @@
         "Chile": {
           "flag": "🇨🇱",
           "ejecutivos": 5,
-          "tickets_mensual": 535.31,
-          "tickets_exec": 107.06,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 113.6,
-          "total_clientes": 568,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
           "usuarios_total": 38.0,
           "usuarios_exec": 7.6,
           "ejecutivos_detalle": [
             {
-              "nombre": "Lorenzo Jamasmie",
-              "correo": "ljamasmie@apprecio.com",
-              "tickets_mensual": 155.78,
-              "reuniones_mensual": 0,
-              "total_clientes": 107.8,
-              "usuarios_total": 0.0
-            },
-            {
-              "nombre": "Camilo Figueroa",
-              "correo": "cfigueroa@apprecio.com",
-              "tickets_mensual": 113.17,
-              "reuniones_mensual": 0,
-              "total_clientes": 91.8,
-              "usuarios_total": 0.0
-            },
-            {
               "nombre": "Benjamin Castro",
               "correo": "bcastro@apprecio.com",
-              "tickets_mensual": 109.25,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 101.8,
+              "total_clientes": 0.0,
               "usuarios_total": 0.0
             },
             {
               "nombre": "Benjamin Gonzalez",
               "correo": "bgonzalez@apprecio.com",
-              "tickets_mensual": 88.02,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 107.8,
+              "total_clientes": 0.0,
               "usuarios_total": 38.0
+            },
+            {
+              "nombre": "Camilo Figueroa",
+              "correo": "cfigueroa@apprecio.com",
+              "tickets_mensual": 0.0,
+              "reuniones_mensual": 0,
+              "total_clientes": 0.0,
+              "usuarios_total": 0.0
             },
             {
               "nombre": "Johanna Calzada",
               "correo": "jcalzada@apprecio.com",
-              "tickets_mensual": 69.09,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 161.8,
+              "total_clientes": 0.0,
+              "usuarios_total": 0.0
+            },
+            {
+              "nombre": "Lorenzo Jamasmie",
+              "correo": "ljamasmie@apprecio.com",
+              "tickets_mensual": 0.0,
+              "reuniones_mensual": 0,
+              "total_clientes": 0.0,
               "usuarios_total": 0.0
             }
           ]
@@ -69,55 +69,55 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 5,
-          "tickets_mensual": 366.85,
-          "tickets_exec": 73.37,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 87.8,
-          "total_clientes": 439,
-          "usuarios_total": 100749.0,
-          "usuarios_exec": 20149.8,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 101352.0,
+          "usuarios_exec": 20270.4,
           "ejecutivos_detalle": [
-            {
-              "nombre": "Santiago Cuellar",
-              "correo": "scuellar@apprecio.com",
-              "tickets_mensual": 106.63,
-              "reuniones_mensual": 0,
-              "total_clientes": 93.6,
-              "usuarios_total": 36823.0
-            },
-            {
-              "nombre": "Roberto Molina",
-              "correo": "rmolina@apprecio.com",
-              "tickets_mensual": 91.63,
-              "reuniones_mensual": 0,
-              "total_clientes": 92.6,
-              "usuarios_total": 31194.0
-            },
-            {
-              "nombre": "Sharon Hernandez",
-              "correo": "shernandez@apprecio.com",
-              "tickets_mensual": 89.94,
-              "reuniones_mensual": 0,
-              "total_clientes": 77.6,
-              "usuarios_total": 20528.0
-            },
             {
               "nombre": "Andersson Leon",
               "correo": "aleon@apprecio.com",
-              "tickets_mensual": 40.32,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 91.6,
-              "usuarios_total": 8561.0
+              "total_clientes": 0.0,
+              "usuarios_total": 8585.4
             },
             {
               "nombre": "Felipe Ospina",
               "correo": "fospina@apprecio.com",
-              "tickets_mensual": 38.32,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 85.6,
-              "usuarios_total": 3643.0
+              "total_clientes": 0.0,
+              "usuarios_total": 3648.4
+            },
+            {
+              "nombre": "Roberto Molina",
+              "correo": "rmolina@apprecio.com",
+              "tickets_mensual": 0.0,
+              "reuniones_mensual": 0,
+              "total_clientes": 0.0,
+              "usuarios_total": 31650.4
+            },
+            {
+              "nombre": "Santiago Cuellar",
+              "correo": "scuellar@apprecio.com",
+              "tickets_mensual": 0.0,
+              "reuniones_mensual": 0,
+              "total_clientes": 0.0,
+              "usuarios_total": 36884.4
+            },
+            {
+              "nombre": "Sharon Hernandez",
+              "correo": "shernandez@apprecio.com",
+              "tickets_mensual": 0.0,
+              "reuniones_mensual": 0,
+              "total_clientes": 0.0,
+              "usuarios_total": 20583.4
             }
           ]
         },
@@ -152,30 +152,30 @@
         "Perú": {
           "flag": "🇵🇪",
           "ejecutivos": 2,
-          "tickets_mensual": 135.69,
-          "tickets_exec": 67.84,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 71.0,
-          "total_clientes": 142,
-          "usuarios_total": 29930.0,
-          "usuarios_exec": 14965.0,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 30315.0,
+          "usuarios_exec": 15157.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
               "correo": "dduran@apprecio.com",
-              "tickets_mensual": 45.46,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 96.5,
-              "usuarios_total": 8320.0
+              "total_clientes": 0.0,
+              "usuarios_total": 8324.0
             },
             {
               "nombre": "Magda Sernaque",
               "correo": "msernaque@apprecio.com",
-              "tickets_mensual": 10.23,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 22.5,
+              "total_clientes": 0.0,
               "usuarios_total": 3505.0
             }
           ]
@@ -194,22 +194,22 @@
         "Chile": {
           "flag": "🇨🇱",
           "ejecutivos": 1,
-          "tickets_mensual": 10.23,
-          "tickets_exec": 10.23,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 33.0,
-          "total_clientes": 33,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
           "usuarios_total": 243.0,
           "usuarios_exec": 243.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Darling Allendes",
               "correo": "dallendes@dcanje.com",
-              "tickets_mensual": 9.77,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 31.0,
+              "total_clientes": 0.0,
               "usuarios_total": 180.0
             }
           ]
@@ -217,23 +217,23 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 1,
-          "tickets_mensual": 9.67,
-          "tickets_exec": 9.67,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 26.0,
-          "total_clientes": 26,
-          "usuarios_total": 3211.0,
-          "usuarios_exec": 3211.0,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 3214.0,
+          "usuarios_exec": 3214.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Laura Galindo",
               "correo": "lgalindo@apprecio.com",
-              "tickets_mensual": 9.67,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 27.0,
-              "usuarios_total": 3211.0
+              "total_clientes": 0.0,
+              "usuarios_total": 3214.0
             }
           ]
         },
@@ -307,23 +307,23 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 1,
-          "tickets_mensual": 73.62,
-          "tickets_exec": 73.62,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 111.0,
-          "total_clientes": 111,
-          "usuarios_total": 11608.0,
-          "usuarios_exec": 11608.0,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 11749.0,
+          "usuarios_exec": 11749.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Paula Montoya",
               "correo": "pmontoya@apprecio.com",
-              "tickets_mensual": 73.62,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 111.0,
-              "usuarios_total": 11608.0
+              "total_clientes": 0.0,
+              "usuarios_total": 11749.0
             }
           ]
         },
@@ -344,30 +344,30 @@
         "México": {
           "flag": "🇲🇽",
           "ejecutivos": 2,
-          "tickets_mensual": 64.85,
-          "tickets_exec": 32.42,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 76.0,
-          "total_clientes": 152,
-          "usuarios_total": 14637.0,
-          "usuarios_exec": 7318.5,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 14701.0,
+          "usuarios_exec": 7350.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Colombina Trujillo",
               "correo": "ctrujillo@dcanje.com",
-              "tickets_mensual": 44.38,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 93.0,
-              "usuarios_total": 11942.5
+              "total_clientes": 0.0,
+              "usuarios_total": 12006.5
             },
             {
               "nombre": "Giovanny Olvera",
               "correo": "golvera@dcanje.com",
-              "tickets_mensual": 20.46,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 60.0,
+              "total_clientes": 0.0,
               "usuarios_total": 2694.5
             }
           ]
@@ -375,22 +375,22 @@
         "Perú": {
           "flag": "🇵🇪",
           "ejecutivos": 1,
-          "tickets_mensual": 58.92,
-          "tickets_exec": 58.92,
+          "tickets_mensual": 0,
+          "tickets_exec": 0.0,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 42.0,
-          "total_clientes": 42,
-          "usuarios_total": 8131.0,
-          "usuarios_exec": 8131.0,
+          "clientes_exec": 0.0,
+          "total_clientes": 0,
+          "usuarios_total": 8168.0,
+          "usuarios_exec": 8168.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Joao Guerra",
               "correo": "jguerra@apprecio.com",
-              "tickets_mensual": 0.38,
+              "tickets_mensual": 0.0,
               "reuniones_mensual": 0,
-              "total_clientes": 3.0,
+              "total_clientes": 0.0,
               "usuarios_total": 695.0
             }
           ]
@@ -407,11 +407,11 @@
   },
   "meta": {
     "reuniones_sin_match": 1,
-    "tickets_sin_asignar": 1299,
-    "tickets_redistribuidos": 1136,
-    "tickets_excluidos": 163,
-    "usuarios_sin_asignar": 213,
-    "usuarios_redistribuidos": 194,
+    "tickets_sin_asignar": 0,
+    "tickets_redistribuidos": 0,
+    "tickets_excluidos": 0,
+    "usuarios_sin_asignar": 215,
+    "usuarios_redistribuidos": 196,
     "usuarios_excluidos": 19
   }
 }
