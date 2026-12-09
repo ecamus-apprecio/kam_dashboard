@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:59.631909+00:00",
+  "generated_at": "2026-12-09T03:33:37.753877+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -76,8 +76,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 88.4,
           "total_clientes": 442,
-          "usuarios_total": 101352.0,
-          "usuarios_exec": 20270.4,
+          "usuarios_total": 101342.0,
+          "usuarios_exec": 20268.4,
           "ejecutivos_detalle": [
             {
               "nombre": "Santiago Cuellar",
@@ -85,7 +85,7 @@
               "tickets_mensual": 107.25,
               "reuniones_mensual": 0,
               "total_clientes": 94.2,
-              "usuarios_total": 36884.4
+              "usuarios_total": 36879.4
             },
             {
               "nombre": "Roberto Molina",
@@ -101,7 +101,7 @@
               "tickets_mensual": 90.94,
               "reuniones_mensual": 0,
               "total_clientes": 78.2,
-              "usuarios_total": 20583.4
+              "usuarios_total": 20585.4
             },
             {
               "nombre": "Andersson Leon",
@@ -117,7 +117,7 @@
               "tickets_mensual": 38.55,
               "reuniones_mensual": 0,
               "total_clientes": 86.2,
-              "usuarios_total": 3648.4
+              "usuarios_total": 3641.4
             }
           ]
         },
@@ -159,8 +159,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 71.5,
           "total_clientes": 143,
-          "usuarios_total": 30315.0,
-          "usuarios_exec": 15157.5,
+          "usuarios_total": 30316.0,
+          "usuarios_exec": 15158.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
@@ -201,8 +201,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 33.0,
           "total_clientes": 33,
-          "usuarios_total": 243.0,
-          "usuarios_exec": 243.0,
+          "usuarios_total": 252.0,
+          "usuarios_exec": 252.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Darling Allendes",
@@ -210,7 +210,7 @@
               "tickets_mensual": 9.92,
               "reuniones_mensual": 0,
               "total_clientes": 31.0,
-              "usuarios_total": 180.0
+              "usuarios_total": 189.0
             }
           ]
         },
@@ -344,31 +344,31 @@
         "México": {
           "flag": "🇲🇽",
           "ejecutivos": 2,
-          "tickets_mensual": 65.08,
-          "tickets_exec": 32.54,
+          "tickets_mensual": 64.92,
+          "tickets_exec": 32.46,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 76.0,
-          "total_clientes": 152,
-          "usuarios_total": 14701.0,
-          "usuarios_exec": 7350.5,
+          "clientes_exec": 77.5,
+          "total_clientes": 155,
+          "usuarios_total": 14671.0,
+          "usuarios_exec": 7335.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Colombina Trujillo",
               "correo": "ctrujillo@dcanje.com",
-              "tickets_mensual": 44.58,
+              "tickets_mensual": 44.62,
               "reuniones_mensual": 0,
-              "total_clientes": 93.0,
-              "usuarios_total": 12006.5
+              "total_clientes": 94.5,
+              "usuarios_total": 11993.5
             },
             {
               "nombre": "Giovanny Olvera",
               "correo": "golvera@dcanje.com",
-              "tickets_mensual": 20.5,
+              "tickets_mensual": 20.31,
               "reuniones_mensual": 0,
-              "total_clientes": 60.0,
-              "usuarios_total": 2694.5
+              "total_clientes": 61.5,
+              "usuarios_total": 2677.5
             }
           ]
         },
@@ -407,8 +407,8 @@
   },
   "meta": {
     "reuniones_sin_match": 1,
-    "tickets_sin_asignar": 1315,
-    "tickets_redistribuidos": 1151,
+    "tickets_sin_asignar": 1318,
+    "tickets_redistribuidos": 1154,
     "tickets_excluidos": 164,
     "usuarios_sin_asignar": 215,
     "usuarios_redistribuidos": 196,

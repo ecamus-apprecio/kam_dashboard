@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:59.631909+00:00",
+  "generated_at": "2026-12-09T03:33:37.753877+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -3470,6 +3470,36 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 1
+    },
+    {
+      "empresa_id": "282",
+      "nombre_empresa": "ICEBOX FARMS",
+      "rut": "IFA1208032Q4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
+    },
+    {
+      "empresa_id": "283",
+      "nombre_empresa": "TEXTRA",
+      "rut": "SAT050516896",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
+    },
+    {
+      "empresa_id": "284",
+      "nombre_empresa": "INSTITUTO DE FERTILIDAD Y GENETICA MERIDA",
+      "rut": "IFG170315PZ7",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
     }
   ],
   "usuarios_sin_asignar": [
@@ -3784,6 +3814,16 @@
       "usuarios_incentivados": 88.0
     },
     {
+      "empresa_id": "89",
+      "nombre_empresa": "CALBAQ S.A.",
+      "rut": "0990135630001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "usuarios_incentivados": 87.0
+    },
+    {
       "empresa_id": "861",
       "nombre_empresa": "Habla Latam",
       "rut": "20610759069",
@@ -3802,16 +3842,6 @@
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 79.0
-    },
-    {
-      "empresa_id": "89",
-      "nombre_empresa": "CALBAQ S.A.",
-      "rut": "0990135630001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 78.0
     },
     {
       "empresa_id": "754",
