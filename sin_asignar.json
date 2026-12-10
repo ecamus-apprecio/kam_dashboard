@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:20:46.674300+00:00",
+  "generated_at": "2026-12-10T09:17:29.391994+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -29,7 +29,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 49
+      "count": 47
     },
     {
       "empresa_id": "505",
@@ -69,7 +69,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 19
+      "count": 18
     },
     {
       "empresa_id": "63",
@@ -522,16 +522,6 @@
       "count": 6
     },
     {
-      "empresa_id": "88",
-      "nombre_empresa": "KUSHKI SA",
-      "rut": "1792574218001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 6
-    },
-    {
       "empresa_id": "22",
       "nombre_empresa": "KASKEY ECUADOR",
       "rut": "1793045901001",
@@ -669,6 +659,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
+      "empresa_id": "88",
+      "nombre_empresa": "KUSHKI SA",
+      "rut": "1792574218001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
       "count": 5
     },
     {
@@ -1695,6 +1695,16 @@
       "empresa_id": "1663",
       "nombre_empresa": "ARTES CULINARIAS S.A.S.",
       "rut": "9009887731",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
+      "empresa_id": "1658",
+      "nombre_empresa": "GRUPO BABEL COLOMBIA SAS",
+      "rut": "9014433233",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2812,16 +2822,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1658",
-      "nombre_empresa": "GRUPO BABEL COLOMBIA SAS",
-      "rut": "9014433233",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1669",
       "nombre_empresa": "HIDRAULICOS J R S.A.S.",
       "rut": "9005210801",
@@ -3551,7 +3551,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1968.0
+      "usuarios_incentivados": 1960.0
     },
     {
       "empresa_id": "1",
@@ -3561,7 +3561,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1593.0
+      "usuarios_incentivados": 1592.0
     },
     {
       "empresa_id": "620",
@@ -3571,7 +3571,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1108.0
+      "usuarios_incentivados": 1096.0
     },
     {
       "empresa_id": "234",
@@ -3604,6 +3604,16 @@
       "usuarios_incentivados": 553.0
     },
     {
+      "empresa_id": "1786",
+      "nombre_empresa": "FONDO DE EMPLEADOS DE TECNOLOGIA DE INFORMACION",
+      "rut": "9006872593",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 535.0
+    },
+    {
       "empresa_id": "434",
       "nombre_empresa": "Entel Call Center Outbound",
       "rut": "96806980-2",
@@ -3611,7 +3621,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 487.0
+      "usuarios_incentivados": 493.0
     },
     {
       "empresa_id": "1495",
@@ -3651,17 +3661,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 360.0
-    },
-    {
-      "empresa_id": "686",
-      "nombre_empresa": "Versilia",
-      "rut": "20609117339",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 338.0
+      "usuarios_incentivados": 356.0
     },
     {
       "empresa_id": "114",
@@ -3671,7 +3671,17 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 333.0
+      "usuarios_incentivados": 334.0
+    },
+    {
+      "empresa_id": "686",
+      "nombre_empresa": "Versilia",
+      "rut": "20609117339",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 332.0
     },
     {
       "empresa_id": "598",
@@ -3781,7 +3791,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 135.0
+      "usuarios_incentivados": 127.0
     },
     {
       "empresa_id": "999",
@@ -3914,6 +3924,16 @@
       "usuarios_incentivados": 72.0
     },
     {
+      "empresa_id": "1777",
+      "nombre_empresa": "EXELTIS S A S",
+      "rut": "9007164524",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
+      "usuarios_incentivados": 70.0
+    },
+    {
       "empresa_id": "82",
       "nombre_empresa": "SMARTSTORES S.A.",
       "rut": "0190495825001",
@@ -3922,6 +3942,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 63.0
+    },
+    {
+      "empresa_id": "1325",
+      "nombre_empresa": "GLOBAL TALENT GT SAS",
+      "rut": "9017487361",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 61.0
     },
     {
       "empresa_id": "1334",
@@ -3982,16 +4012,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 50.0
-    },
-    {
-      "empresa_id": "1325",
-      "nombre_empresa": "GLOBAL TALENT GT SAS",
-      "rut": "9017487361",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 48.0
     },
     {
       "empresa_id": "23",
@@ -4064,6 +4084,16 @@
       "usuarios_incentivados": 45.0
     },
     {
+      "empresa_id": "1343",
+      "nombre_empresa": "E-DENTAL COLOMBIA SAS",
+      "rut": "9010525270",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 43.0
+    },
+    {
       "empresa_id": "15",
       "nombre_empresa": "SIIGO",
       "rut": "992560754001",
@@ -4072,16 +4102,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 43.0
-    },
-    {
-      "empresa_id": "1343",
-      "nombre_empresa": "E-DENTAL COLOMBIA SAS",
-      "rut": "9010525270",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 42.0
     },
     {
       "empresa_id": "901",
@@ -4202,16 +4222,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 33.0
-    },
-    {
-      "empresa_id": "1777",
-      "nombre_empresa": "EXELTIS S A S",
-      "rut": "9007164524",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
-      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "63",
@@ -4724,12 +4734,32 @@
       "usuarios_incentivados": 10.0
     },
     {
+      "empresa_id": "937",
+      "nombre_empresa": "LUMINICOS SAC",
+      "rut": "20551607322",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
       "empresa_id": "1203",
       "nombre_empresa": "BUK CHILE",
       "rut": "901380344",
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "1503",
+      "nombre_empresa": "HARTUNG Y COMPAÑIA SAS",
+      "rut": "8600078735",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 10.0
     },
@@ -4767,16 +4797,6 @@
       "empresa_id": "1411",
       "nombre_empresa": "ICONICO STUDIO SAS",
       "rut": "9013626150",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
-    },
-    {
-      "empresa_id": "1503",
-      "nombre_empresa": "HARTUNG Y COMPAÑIA SAS",
-      "rut": "8600078735",
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
@@ -5347,16 +5367,6 @@
       "empresa_id": "1741",
       "nombre_empresa": "ITALCOL ZONA FRANCA S.A.S",
       "rut": "9014851656",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1786",
-      "nombre_empresa": "FONDO DE EMPLEADOS DE TECNOLOGIA DE INFORMACION",
-      "rut": "9006872593",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
