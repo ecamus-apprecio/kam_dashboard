@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:17:29.391994+00:00",
+  "generated_at": "2026-12-11T05:37:01.923436+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -19,7 +19,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 55
+      "count": 53
     },
     {
       "empresa_id": "1802",
@@ -49,7 +49,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 30
+      "count": 31
     },
     {
       "empresa_id": "686",
@@ -92,12 +92,12 @@
       "count": 16
     },
     {
-      "empresa_id": "343",
-      "nombre_empresa": "ENTEL CHILE - CALL CENTER",
-      "rut": "92580000 - 7",
-      "pais": "Perú",
+      "empresa_id": "1368",
+      "nombre_empresa": "INDIGO SEGUROS LIMITADA",
+      "rut": "9009797448",
+      "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 15
     },
@@ -122,29 +122,9 @@
       "count": 14
     },
     {
-      "empresa_id": "1368",
-      "nombre_empresa": "INDIGO SEGUROS LIMITADA",
-      "rut": "9009797448",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 14
-    },
-    {
       "empresa_id": "72",
       "nombre_empresa": "GENFAR DEL ECUADOR S.A.S.",
       "rut": "1793197944001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 14
-    },
-    {
-      "empresa_id": "68",
-      "nombre_empresa": "SATRACK SA",
-      "rut": "1792337321001",
       "pais": "Ecuador",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
@@ -182,22 +162,22 @@
       "count": 13
     },
     {
+      "empresa_id": "68",
+      "nombre_empresa": "SATRACK SA",
+      "rut": "1792337321001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "count": 13
+    },
+    {
       "empresa_id": "10",
       "nombre_empresa": "Apprecio",
       "rut": "76.339.081-0",
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 12
-    },
-    {
-      "empresa_id": "165",
-      "nombre_empresa": "ENTEL-CHILE S.A.",
-      "rut": "92580000",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 12
     },
@@ -229,6 +209,16 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
+      "count": 11
+    },
+    {
+      "empresa_id": "86",
+      "nombre_empresa": "ASPENPHARMA S.A.",
+      "rut": "1792453712001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
       "count": 11
     },
     {
@@ -272,13 +262,13 @@
       "count": 10
     },
     {
-      "empresa_id": "86",
-      "nombre_empresa": "ASPENPHARMA S.A.",
-      "rut": "1792453712001",
-      "pais": "Ecuador",
+      "empresa_id": "1407",
+      "nombre_empresa": "INNOVACURE SAS",
+      "rut": "9008728262",
+      "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
       "count": 10
     },
     {
@@ -302,12 +292,22 @@
       "count": 9
     },
     {
-      "empresa_id": "1407",
-      "nombre_empresa": "INNOVACURE SAS",
-      "rut": "9008728262",
+      "empresa_id": "343",
+      "nombre_empresa": "ENTEL CHILE - CALL CENTER",
+      "rut": "92580000 - 7",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 9
+    },
+    {
+      "empresa_id": "165",
+      "nombre_empresa": "ENTEL-CHILE S.A.",
+      "rut": "92580000",
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 9
     },
@@ -382,6 +382,16 @@
       "count": 8
     },
     {
+      "empresa_id": "1409",
+      "nombre_empresa": "TIENDAS MEDICAS ESPECIALIZADAS SAS",
+      "rut": "9010904869",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 8
+    },
+    {
       "empresa_id": "861",
       "nombre_empresa": "Habla Latam",
       "rut": "20610759069",
@@ -402,19 +412,19 @@
       "count": 7
     },
     {
-      "empresa_id": "1409",
-      "nombre_empresa": "TIENDAS MEDICAS ESPECIALIZADAS SAS",
-      "rut": "9010904869",
+      "empresa_id": "1531",
+      "nombre_empresa": "CORPOEDUCACION",
+      "rut": "8300161450",
       "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 7
     },
     {
-      "empresa_id": "1531",
-      "nombre_empresa": "CORPOEDUCACION",
-      "rut": "8300161450",
+      "empresa_id": "1589",
+      "nombre_empresa": "HOYA LENS COLOMBIA S.A.S.",
+      "rut": "901538753",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -502,19 +512,19 @@
       "count": 6
     },
     {
-      "empresa_id": "1528",
-      "nombre_empresa": "FONDO DE EMPLEADOS DE RECAMIER",
-      "rut": "8001679271",
+      "empresa_id": "1052",
+      "nombre_empresa": "SOFTCARIBBEAN S.A.S",
+      "rut": "9002300040",
       "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "BDM",
       "count": 6
     },
     {
-      "empresa_id": "1589",
-      "nombre_empresa": "HOYA LENS COLOMBIA S.A.S.",
-      "rut": "901538753",
+      "empresa_id": "1528",
+      "nombre_empresa": "FONDO DE EMPLEADOS DE RECAMIER",
+      "rut": "8001679271",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -582,16 +592,6 @@
       "count": 5
     },
     {
-      "empresa_id": "1052",
-      "nombre_empresa": "SOFTCARIBBEAN S.A.S",
-      "rut": "9002300040",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "BDM",
-      "count": 5
-    },
-    {
       "empresa_id": "1364",
       "nombre_empresa": "CORPORACIÓN EDUCATIVA COLEGIO SAGRADO CORAZON MONT",
       "rut": "8110027879",
@@ -652,6 +652,16 @@
       "count": 5
     },
     {
+      "empresa_id": "1638",
+      "nombre_empresa": "BOLSA DE VALORES DE COLOMBIA S A",
+      "rut": "830085426",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
       "empresa_id": "1698",
       "nombre_empresa": "BIEN RAIZ S.A.S",
       "rut": "8909376555",
@@ -698,6 +708,16 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
+      "empresa_id": "2030",
+      "nombre_empresa": "PACIFIC NUTRITION",
+      "rut": "76290153-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 4
     },
@@ -812,6 +832,16 @@
       "count": 4
     },
     {
+      "empresa_id": "1792",
+      "nombre_empresa": "VEOLIA COLOMBIA S.A.S. E.S.P.",
+      "rut": "8070050208",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
       "empresa_id": "1153",
       "nombre_empresa": "MUMU COLOMBIA SAS",
       "rut": "9016576244",
@@ -912,16 +942,6 @@
       "count": 4
     },
     {
-      "empresa_id": "1638",
-      "nombre_empresa": "BOLSA DE VALORES DE COLOMBIA S A",
-      "rut": "830085426",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
       "empresa_id": "1679",
       "nombre_empresa": "PERPLEX GROUP COLOMBIA S.A.S",
       "rut": "9013903829",
@@ -1008,16 +1028,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 3
-    },
-    {
-      "empresa_id": "2030",
-      "nombre_empresa": "PACIFIC NUTRITION",
-      "rut": "76290153-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 3
     },
@@ -1129,6 +1139,16 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "BDM",
+      "count": 3
+    },
+    {
+      "empresa_id": "1453",
+      "nombre_empresa": "MAINSOFT CONSULTING SAS",
+      "rut": "9004878523",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
       "count": 3
     },
     {
@@ -1442,16 +1462,6 @@
       "count": 2
     },
     {
-      "empresa_id": "105",
-      "nombre_empresa": "NORDEN",
-      "rut": "760594938",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
       "empresa_id": "2083",
       "nombre_empresa": "Agrícola san Pablo de vilcun spa",
       "rut": "78541620-1",
@@ -1619,16 +1629,6 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "aavila@apprecio.com",
       "redistribuido_a": "BDM",
-      "count": 2
-    },
-    {
-      "empresa_id": "1453",
-      "nombre_empresa": "MAINSOFT CONSULTING SAS",
-      "rut": "9004878523",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
       "count": 2
     },
     {
@@ -1812,6 +1812,16 @@
       "count": 2
     },
     {
+      "empresa_id": "1800",
+      "nombre_empresa": "MONTC INVESTMENT S.A.S.",
+      "rut": "9018284719",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
+      "count": 2
+    },
+    {
       "empresa_id": "1769",
       "nombre_empresa": "VEOLIA AGUAS DE LA GUAJIRA S.A.S E.S.P.",
       "rut": "9014348315",
@@ -1922,9 +1932,29 @@
       "count": 2
     },
     {
+      "empresa_id": "271",
+      "nombre_empresa": "Mundo Joven",
+      "rut": "MAE1007128N4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 2
+    },
+    {
       "empresa_id": "273",
       "nombre_empresa": "FREXPORT",
       "rut": "FRE800625RX9",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 2
+    },
+    {
+      "empresa_id": "275",
+      "nombre_empresa": "AIRLIFE",
+      "rut": "GAM090724AV6",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2242,6 +2272,16 @@
       "count": 1
     },
     {
+      "empresa_id": "105",
+      "nombre_empresa": "NORDEN",
+      "rut": "760594938",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "2067",
       "nombre_empresa": "Centro de Atención Odontológica Norden",
       "rut": "76.059.493-8",
@@ -2315,6 +2355,26 @@
       "empresa_id": "2087",
       "nombre_empresa": "J Y R AUTOS SPA",
       "rut": "76543569-2",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "2088",
+      "nombre_empresa": "Actega Chile",
+      "rut": "77340880-7",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "2089",
+      "nombre_empresa": "IA Diez SpA",
+      "rut": "78439099-3",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2515,6 +2575,16 @@
       "empresa_id": "1006",
       "nombre_empresa": "CORRIENTE - ZEGEL",
       "rut": "20553617627",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1046",
+      "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
+      "rut": "20609298589",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3132,16 +3202,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1792",
-      "nombre_empresa": "VEOLIA COLOMBIA S.A.S. E.S.P.",
-      "rut": "8070050208",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1756",
       "nombre_empresa": "LAWCRAFT S.A.S",
       "rut": "9018291210",
@@ -3182,16 +3242,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1800",
-      "nombre_empresa": "MONTC INVESTMENT S.A.S.",
-      "rut": "9018284719",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
-      "count": 1
-    },
-    {
       "empresa_id": "1765",
       "nombre_empresa": "CABIFY TRANSPORTES SAS",
       "rut": "9005993903",
@@ -3229,6 +3279,26 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1814",
+      "nombre_empresa": "CABIFY SERVICIOS TN S.A.S",
+      "rut": "9013877497",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1817",
+      "nombre_empresa": "INFRAESTRUCTURA DIGITAL SAS",
+      "rut": "9004227984",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
       "count": 1
     },
     {
@@ -3442,29 +3512,9 @@
       "count": 1
     },
     {
-      "empresa_id": "271",
-      "nombre_empresa": "Mundo Joven",
-      "rut": "MAE1007128N4",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 1
-    },
-    {
       "empresa_id": "276",
       "nombre_empresa": "COMFU SA DE CV",
       "rut": "COM150804TQ9",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 1
-    },
-    {
-      "empresa_id": "275",
-      "nombre_empresa": "AIRLIFE",
-      "rut": "GAM090724AV6",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3541,7 +3591,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 1996.0
+      "usuarios_incentivados": 1999.0
     },
     {
       "empresa_id": "343",
@@ -3551,7 +3601,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1960.0
+      "usuarios_incentivados": 1962.0
     },
     {
       "empresa_id": "1",
@@ -3574,6 +3624,16 @@
       "usuarios_incentivados": 1096.0
     },
     {
+      "empresa_id": "279",
+      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
+      "rut": "EME880309SK5",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 1062.0
+    },
+    {
       "empresa_id": "234",
       "nombre_empresa": "GRUPO MORSA",
       "rut": "ECL1906253I5",
@@ -3582,16 +3642,6 @@
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 843.0
-    },
-    {
-      "empresa_id": "279",
-      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
-      "rut": "EME880309SK5",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 756.0
     },
     {
       "empresa_id": "1528",
@@ -3621,7 +3671,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 493.0
+      "usuarios_incentivados": 492.0
     },
     {
       "empresa_id": "1495",
@@ -3644,16 +3694,6 @@
       "usuarios_incentivados": 391.0
     },
     {
-      "empresa_id": "938",
-      "nombre_empresa": "SALESLAND CHILE",
-      "rut": "5555",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 364.0
-    },
-    {
       "empresa_id": "165",
       "nombre_empresa": "ENTEL-CHILE S.A.",
       "rut": "92580000",
@@ -3661,7 +3701,17 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 356.0
+      "usuarios_incentivados": 354.0
+    },
+    {
+      "empresa_id": "938",
+      "nombre_empresa": "SALESLAND CHILE",
+      "rut": "5555",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 343.0
     },
     {
       "empresa_id": "114",
@@ -3671,7 +3721,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 334.0
+      "usuarios_incentivados": 338.0
     },
     {
       "empresa_id": "686",
@@ -3694,6 +3744,16 @@
       "usuarios_incentivados": 250.0
     },
     {
+      "empresa_id": "1493",
+      "nombre_empresa": "COMPAÑIA ASEGURADORA DE FIANZAS S A",
+      "rut": "8600703749",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 225.0
+    },
+    {
       "empresa_id": "889",
       "nombre_empresa": "CHOCOLATES DE PERU S.A.",
       "rut": "20514584789",
@@ -3712,16 +3772,6 @@
       "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 222.0
-    },
-    {
-      "empresa_id": "1493",
-      "nombre_empresa": "COMPAÑIA ASEGURADORA DE FIANZAS S A",
-      "rut": "8600703749",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 218.0
     },
     {
       "empresa_id": "1202",
@@ -3771,7 +3821,17 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 139.0
+      "usuarios_incentivados": 166.0
+    },
+    {
+      "empresa_id": "1368",
+      "nombre_empresa": "INDIGO SEGUROS LIMITADA",
+      "rut": "9009797448",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 131.0
     },
     {
       "empresa_id": "788",
@@ -3781,7 +3841,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 136.0
+      "usuarios_incentivados": 129.0
     },
     {
       "empresa_id": "79",
@@ -3802,16 +3862,6 @@
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 125.0
-    },
-    {
-      "empresa_id": "1368",
-      "nombre_empresa": "INDIGO SEGUROS LIMITADA",
-      "rut": "9009797448",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 124.0
     },
     {
       "empresa_id": "1679",
@@ -3851,7 +3901,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 88.0
+      "usuarios_incentivados": 93.0
     },
     {
       "empresa_id": "89",
@@ -4104,6 +4154,26 @@
       "usuarios_incentivados": 43.0
     },
     {
+      "empresa_id": "1407",
+      "nombre_empresa": "INNOVACURE SAS",
+      "rut": "9008728262",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 41.0
+    },
+    {
+      "empresa_id": "210",
+      "nombre_empresa": "Be Exponential",
+      "rut": "DSW220805EJ6",
+      "pais": "México",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jtejada@dcanje.com",
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 39.0
+    },
+    {
       "empresa_id": "901",
       "nombre_empresa": "UPN CAMPAÑAS POSGRADO",
       "rut": "20215276024",
@@ -4121,16 +4191,6 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 38.0
-    },
-    {
-      "empresa_id": "210",
-      "nombre_empresa": "Be Exponential",
-      "rut": "DSW220805EJ6",
-      "pais": "México",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jtejada@dcanje.com",
-      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 38.0
     },
     {
@@ -4174,6 +4234,16 @@
       "usuarios_incentivados": 35.0
     },
     {
+      "empresa_id": "1572",
+      "nombre_empresa": "OGC CONTADORES ASOCIADOS SAS",
+      "rut": "800230187",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 35.0
+    },
+    {
       "empresa_id": "320",
       "nombre_empresa": "ENTEL - INNOVACIÓN",
       "rut": "20106897914",
@@ -4192,26 +4262,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "1572",
-      "nombre_empresa": "OGC CONTADORES ASOCIADOS SAS",
-      "rut": "800230187",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "1407",
-      "nombre_empresa": "INNOVACURE SAS",
-      "rut": "9008728262",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 33.0
     },
     {
       "empresa_id": "86",
@@ -4894,6 +4944,16 @@
       "usuarios_incentivados": 7.0
     },
     {
+      "empresa_id": "1591",
+      "nombre_empresa": "PINEAPP COLOMBIA S.A.S.",
+      "rut": "900917993",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 7.0
+    },
+    {
       "empresa_id": "1717",
       "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
       "rut": "9017296348",
@@ -4924,22 +4984,22 @@
       "usuarios_incentivados": 6.0
     },
     {
+      "empresa_id": "1046",
+      "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
+      "rut": "20609298589",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
       "empresa_id": "1140",
       "nombre_empresa": "MPI PHARMACEUTICA COLOMBIA SAS",
       "rut": "9009080612",
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
-    },
-    {
-      "empresa_id": "1591",
-      "nombre_empresa": "PINEAPP COLOMBIA S.A.S.",
-      "rut": "900917993",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 6.0
     },
