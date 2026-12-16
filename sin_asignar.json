@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:55:26.289976+00:00",
+  "generated_at": "2026-12-16T23:53:23.065440+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -19,7 +19,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 46
+      "count": 47
     },
     {
       "empresa_id": "505",
@@ -82,6 +82,16 @@
       "count": 16
     },
     {
+      "empresa_id": "252",
+      "nombre_empresa": "ACSI RESEARCH",
+      "rut": "ARE150319Q48",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 15
+    },
+    {
       "empresa_id": "72",
       "nombre_empresa": "GENFAR DEL ECUADOR S.A.S.",
       "rut": "1793197944001",
@@ -99,16 +109,6 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 14
-    },
-    {
-      "empresa_id": "252",
-      "nombre_empresa": "ACSI RESEARCH",
-      "rut": "ARE150319Q48",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
       "count": 14
     },
     {
@@ -1022,6 +1022,16 @@
       "count": 2
     },
     {
+      "empresa_id": "1048",
+      "nombre_empresa": "KARLA YENNIFER ALIAGA CHAVEZ- HOCHSCHILD",
+      "rut": "76302345",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "1",
       "nombre_empresa": "Apprecio",
       "rut": "763390810",
@@ -1582,6 +1592,16 @@
       "count": 1
     },
     {
+      "empresa_id": "2096",
+      "nombre_empresa": "Proyectos y Servicios Ambientales SPA",
+      "rut": "76696879-1",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "661",
       "nombre_empresa": "Bonda",
       "rut": "20609428253",
@@ -1775,6 +1795,36 @@
       "empresa_id": "1046",
       "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
       "rut": "20609298589",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1109",
+      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
+      "rut": "20604278580",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1110",
+      "nombre_empresa": "PRAMA INGENIEROS S.A.C.",
+      "rut": "20260933419",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1111",
+      "nombre_empresa": "TYM INGENIEROS E.I.R.L.",
+      "rut": "20478102217",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
