@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:21:03.363939+00:00",
+  "generated_at": "2026-12-17T12:42:22.939402+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -14,8 +14,8 @@
         "Chile": {
           "flag": "🇨🇱",
           "ejecutivos": 5,
-          "tickets_mensual": 537.85,
-          "tickets_exec": 107.57,
+          "tickets_mensual": 538.08,
+          "tickets_exec": 107.62,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
@@ -27,7 +27,7 @@
             {
               "nombre": "Lorenzo Jamasmie",
               "correo": "ljamasmie@apprecio.com",
-              "tickets_mensual": 152.77,
+              "tickets_mensual": 152.85,
               "reuniones_mensual": 0,
               "total_clientes": 111.4,
               "usuarios_total": 40815.6
@@ -51,7 +51,7 @@
             {
               "nombre": "Benjamin Gonzalez",
               "correo": "bgonzalez@apprecio.com",
-              "tickets_mensual": 90.69,
+              "tickets_mensual": 90.85,
               "reuniones_mensual": 0,
               "total_clientes": 109.4,
               "usuarios_total": 57078.6
