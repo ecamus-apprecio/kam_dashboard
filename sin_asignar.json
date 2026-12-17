@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:53:23.065440+00:00",
+  "generated_at": "2026-12-17T05:21:03.363939+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -152,26 +152,6 @@
       "count": 12
     },
     {
-      "empresa_id": "343",
-      "nombre_empresa": "ENTEL CHILE - CALL CENTER",
-      "rut": "92580000 - 7",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 12
-    },
-    {
-      "empresa_id": "86",
-      "nombre_empresa": "ASPENPHARMA S.A.",
-      "rut": "1792453712001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 12
-    },
-    {
       "empresa_id": "210",
       "nombre_empresa": "Be Exponential",
       "rut": "DSW220805EJ6",
@@ -182,6 +162,16 @@
       "count": 12
     },
     {
+      "empresa_id": "343",
+      "nombre_empresa": "ENTEL CHILE - CALL CENTER",
+      "rut": "92580000 - 7",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 11
+    },
+    {
       "empresa_id": "895",
       "nombre_empresa": "Administrador - AUNA FUERZA",
       "rut": "20550028515",
@@ -189,6 +179,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "count": 11
+    },
+    {
+      "empresa_id": "86",
+      "nombre_empresa": "ASPENPHARMA S.A.",
+      "rut": "1792453712001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
       "count": 11
     },
     {
@@ -928,16 +928,6 @@
       "pais": "Perú",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "830",
-      "nombre_empresa": "MARKETING FUTURO LAB",
-      "rut": "20609755246",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
       "count": 2
     },
@@ -1802,6 +1792,16 @@
       "count": 1
     },
     {
+      "empresa_id": "830",
+      "nombre_empresa": "MARKETING FUTURO LAB",
+      "rut": "20609755246",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dduran@app",
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "1109",
       "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
       "rut": "20604278580",
@@ -1825,6 +1825,16 @@
       "empresa_id": "1111",
       "nombre_empresa": "TYM INGENIEROS E.I.R.L.",
       "rut": "20478102217",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1112",
+      "nombre_empresa": "Q.P.R. SAC",
+      "rut": "20524045843",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2140,6 +2150,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 1
+    },
+    {
+      "empresa_id": "291",
+      "nombre_empresa": "PERCEPTA",
+      "rut": "PCL121128TW4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
     }
   ],
   "usuarios_sin_asignar": [
@@ -2161,7 +2181,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1924.0
+      "usuarios_incentivados": 1930.0
     },
     {
       "empresa_id": "1",
@@ -2191,7 +2211,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1055.0
+      "usuarios_incentivados": 1043.0
     },
     {
       "empresa_id": "1802",
@@ -2201,7 +2221,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 888.0
+      "usuarios_incentivados": 867.0
     },
     {
       "empresa_id": "234",
@@ -2414,6 +2434,16 @@
       "usuarios_incentivados": 109.0
     },
     {
+      "empresa_id": "894",
+      "nombre_empresa": "CODELPA PERU S.A.C.",
+      "rut": "20548977585",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 94.0
+    },
+    {
       "empresa_id": "89",
       "nombre_empresa": "CALBAQ S.A.",
       "rut": "0990135630001",
@@ -2452,16 +2482,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 77.0
-    },
-    {
-      "empresa_id": "894",
-      "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 76.0
     },
     {
       "empresa_id": "1758",
@@ -2574,16 +2594,6 @@
       "usuarios_incentivados": 43.0
     },
     {
-      "empresa_id": "1943",
-      "nombre_empresa": "NILO ARROYO",
-      "rut": "76345095-3",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 40.0
-    },
-    {
       "empresa_id": "275",
       "nombre_empresa": "AIRLIFE",
       "rut": "GAM090724AV6",
@@ -2591,6 +2601,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 43.0
+    },
+    {
+      "empresa_id": "1943",
+      "nombre_empresa": "NILO ARROYO",
+      "rut": "76345095-3",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
       "usuarios_incentivados": 40.0
     },
     {
@@ -2644,16 +2664,6 @@
       "usuarios_incentivados": 36.0
     },
     {
-      "empresa_id": "86",
-      "nombre_empresa": "ASPENPHARMA S.A.",
-      "rut": "1792453712001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 35.0
-    },
-    {
       "empresa_id": "1754",
       "nombre_empresa": "Americar",
       "rut": "76414568-2",
@@ -2702,6 +2712,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 31.0
+    },
+    {
+      "empresa_id": "86",
+      "nombre_empresa": "ASPENPHARMA S.A.",
+      "rut": "1792453712001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "usuarios_incentivados": 30.0
     },
     {
       "empresa_id": "2075",
@@ -2977,6 +2997,16 @@
       "empresa_id": "2034",
       "nombre_empresa": "Central Fibra",
       "rut": "78077264-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 12.0
+    },
+    {
+      "empresa_id": "2095",
+      "nombre_empresa": "NDU INGENIERIA LTDA",
+      "rut": "78731270-5",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3650,6 +3680,16 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "1048",
+      "nombre_empresa": "KARLA YENNIFER ALIAGA CHAVEZ- HOCHSCHILD",
+      "rut": "76302345",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 1.0
     },
