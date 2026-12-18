@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:37:24.356671+00:00",
+  "generated_at": "2026-12-18T00:19:53.460308+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -9,7 +9,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 92
+      "count": 91
     },
     {
       "empresa_id": "114",
@@ -29,17 +29,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 48
-    },
-    {
-      "empresa_id": "505",
-      "nombre_empresa": "TresMontes lucchetti",
-      "rut": "995505800",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 33
+      "count": 50
     },
     {
       "empresa_id": "89",
@@ -50,6 +40,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 32
+    },
+    {
+      "empresa_id": "505",
+      "nombre_empresa": "TresMontes lucchetti",
+      "rut": "995505800",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 31
     },
     {
       "empresa_id": "686",
@@ -92,16 +92,6 @@
       "count": 16
     },
     {
-      "empresa_id": "895",
-      "nombre_empresa": "Administrador - AUNA FUERZA",
-      "rut": "20550028515",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 15
-    },
-    {
       "empresa_id": "1368",
       "nombre_empresa": "INDIGO SEGUROS LIMITADA",
       "rut": "9009797448",
@@ -130,6 +120,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 15
+    },
+    {
+      "empresa_id": "895",
+      "nombre_empresa": "Administrador - AUNA FUERZA",
+      "rut": "20550028515",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 14
     },
     {
       "empresa_id": "1407",
@@ -792,16 +792,6 @@
       "count": 4
     },
     {
-      "empresa_id": "754",
-      "nombre_empresa": "FORD - FUERZA",
-      "rut": "20555903546",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
       "empresa_id": "690",
       "nombre_empresa": "TM Gestion inmobiliaria",
       "rut": "20549790373",
@@ -858,16 +848,6 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
-      "empresa_id": "1153",
-      "nombre_empresa": "MUMU COLOMBIA SAS",
-      "rut": "9016576244",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 4
     },
@@ -1142,6 +1122,16 @@
       "count": 3
     },
     {
+      "empresa_id": "754",
+      "nombre_empresa": "FORD - FUERZA",
+      "rut": "20555903546",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
       "empresa_id": "430",
       "nombre_empresa": "Grasas S.A.",
       "rut": "8913005294",
@@ -1169,6 +1159,16 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
+      "count": 3
+    },
+    {
+      "empresa_id": "1153",
+      "nombre_empresa": "MUMU COLOMBIA SAS",
+      "rut": "9016576244",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
       "count": 3
     },
     {
@@ -1748,16 +1748,6 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "121",
-      "nombre_empresa": "FUNDACION UNIVERSITARIA INTERNACIONAL DE LA RIOJA",
-      "rut": "90109661",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 2
     },
@@ -2792,6 +2782,36 @@
       "count": 1
     },
     {
+      "empresa_id": "1119",
+      "nombre_empresa": "QUALITEST INTERNATIONAL SERVICE S.A.C.",
+      "rut": "20428671016",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1120",
+      "nombre_empresa": "CREACIONES TEXTILES AYM S.A.C.",
+      "rut": "20604926484",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1121",
+      "nombre_empresa": "HIPERDERECHO",
+      "rut": "20551193099",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "666",
       "nombre_empresa": "Cy Send",
       "rut": "555555555",
@@ -2948,6 +2968,16 @@
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "121",
+      "nombre_empresa": "FUNDACION UNIVERSITARIA INTERNACIONAL DE LA RIOJA",
+      "rut": "90109661",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 1
     },
@@ -3522,6 +3552,26 @@
       "count": 1
     },
     {
+      "empresa_id": "1833",
+      "nombre_empresa": "CAROL TATIANA DIAZ DIAZ",
+      "rut": "40365624",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1835",
+      "nombre_empresa": "NIPOS NUEVAS IDEAS SAS",
+      "rut": "9011649188",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "92",
       "nombre_empresa": "Madison Performance Group",
       "rut": "134141712",
@@ -3568,16 +3618,6 @@
       "pais": "Ecuador",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": null,
-      "count": 1
-    },
-    {
-      "empresa_id": "60",
-      "nombre_empresa": "MEGONETWORKS",
-      "rut": "1793065457001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 1
     },
@@ -3835,6 +3875,16 @@
       "empresa_id": "291",
       "nombre_empresa": "PERCEPTA",
       "rut": "PCL121128TW4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
+    },
+    {
+      "empresa_id": "292",
+      "nombre_empresa": "JALV TECHNOLOGIES CONSULTING",
+      "rut": "JTC180521JP1",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
