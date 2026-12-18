@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:19:53.460308+00:00",
+  "generated_at": "2026-12-18T09:19:04.916366+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -3901,7 +3901,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2733.0
+      "usuarios_incentivados": 2730.0
     },
     {
       "empresa_id": "343",
@@ -3911,7 +3911,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1930.0
+      "usuarios_incentivados": 1935.0
     },
     {
       "empresa_id": "1",
@@ -3921,7 +3921,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1595.0
+      "usuarios_incentivados": 1596.0
     },
     {
       "empresa_id": "279",
@@ -3941,7 +3941,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1043.0
+      "usuarios_incentivados": 1038.0
     },
     {
       "empresa_id": "1802",
@@ -4141,7 +4141,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 124.0
+      "usuarios_incentivados": 121.0
     },
     {
       "empresa_id": "849",
@@ -4181,7 +4181,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 88.0
+      "usuarios_incentivados": 87.0
     },
     {
       "empresa_id": "861",
@@ -4201,7 +4201,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 80.0
+      "usuarios_incentivados": 79.0
     },
     {
       "empresa_id": "754",
@@ -4222,6 +4222,16 @@
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 74.0
+    },
+    {
+      "empresa_id": "261",
+      "nombre_empresa": "COFLEX",
+      "rut": "COF980508MD4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 73.0
     },
     {
       "empresa_id": "2054",
@@ -4284,16 +4294,6 @@
       "usuarios_incentivados": 48.0
     },
     {
-      "empresa_id": "261",
-      "nombre_empresa": "COFLEX",
-      "rut": "COF980508MD4",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 47.0
-    },
-    {
       "empresa_id": "2033",
       "nombre_empresa": "Envista",
       "rut": "85025400-1",
@@ -4332,6 +4332,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 43.0
+    },
+    {
+      "empresa_id": "290",
+      "nombre_empresa": "INMOBILIARIA POPS MEXICO",
+      "rut": "IPM200123M64",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 41.0
     },
     {
       "empresa_id": "1943",
@@ -4541,6 +4551,16 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
+      "usuarios_incentivados": 21.0
+    },
+    {
+      "empresa_id": "247",
+      "nombre_empresa": "SPOT2",
+      "rut": "STD2303026L2",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 21.0
     },
     {
@@ -4754,16 +4774,6 @@
       "usuarios_incentivados": 11.0
     },
     {
-      "empresa_id": "830",
-      "nombre_empresa": "MARKETING FUTURO LAB",
-      "rut": "20609755246",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 11.0
-    },
-    {
       "empresa_id": "68",
       "nombre_empresa": "SATRACK SA",
       "rut": "1792337321001",
@@ -4884,6 +4894,16 @@
       "usuarios_incentivados": 8.0
     },
     {
+      "empresa_id": "1121",
+      "nombre_empresa": "HIPERDERECHO",
+      "rut": "20551193099",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 8.0
+    },
+    {
       "empresa_id": "2003",
       "nombre_empresa": "COMERCIAL CENTRAL CHILE",
       "rut": "76026619-1",
@@ -4930,6 +4950,16 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "830",
+      "nombre_empresa": "MARKETING FUTURO LAB",
+      "rut": "20609755246",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 6.0
     },
@@ -5274,6 +5304,16 @@
       "usuarios_incentivados": 2.0
     },
     {
+      "empresa_id": "2097",
+      "nombre_empresa": "INMOBILIARIA FERMIN VIVACETA SPA",
+      "rut": "77565261-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 2.0
+    },
+    {
       "empresa_id": "864",
       "nombre_empresa": "GRUPO BESCA",
       "rut": "20601420458",
@@ -5424,6 +5464,16 @@
       "usuarios_incentivados": 1.0
     },
     {
+      "empresa_id": "1061",
+      "nombre_empresa": "EXPERTIA CAPITAL GROUP S.A.C.",
+      "rut": "20537563363",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
       "empresa_id": "843",
       "nombre_empresa": "Talana",
       "rut": "2060764059",
@@ -5467,6 +5517,16 @@
       "empresa_id": "1018",
       "nombre_empresa": "CALZADOS RUIZ S.R.L.",
       "rut": "20136498470",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "1110",
+      "nombre_empresa": "PRAMA INGENIEROS S.A.C.",
+      "rut": "20260933419",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
