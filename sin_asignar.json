@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:33:50.362290+00:00",
+  "generated_at": "2026-12-18T21:45:21.352239+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -452,6 +452,16 @@
       "count": 7
     },
     {
+      "empresa_id": "1603",
+      "nombre_empresa": "IMPORMEDICAL EQUIPOS Y SUMINISTROS MEDICOS S A",
+      "rut": "9002610899",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
+      "count": 7
+    },
+    {
       "empresa_id": "235",
       "nombre_empresa": "H+Patrimonial",
       "rut": "HSE080218RK5",
@@ -532,16 +542,6 @@
       "count": 6
     },
     {
-      "empresa_id": "1603",
-      "nombre_empresa": "IMPORMEDICAL EQUIPOS Y SUMINISTROS MEDICOS S A",
-      "rut": "9002610899",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
-      "count": 6
-    },
-    {
       "empresa_id": "1052",
       "nombre_empresa": "SOFTCARIBBEAN S.A.S",
       "rut": "9002300040",
@@ -592,6 +592,16 @@
       "count": 6
     },
     {
+      "empresa_id": "88",
+      "nombre_empresa": "KUSHKI SA",
+      "rut": "1792574218001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "count": 6
+    },
+    {
       "empresa_id": "22",
       "nombre_empresa": "KASKEY ECUADOR",
       "rut": "1793045901001",
@@ -615,6 +625,16 @@
       "empresa_id": "2029",
       "nombre_empresa": "DUMMY",
       "rut": "76932696-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
+      "empresa_id": "2021",
+      "nombre_empresa": "NUAM",
+      "rut": "77726203-3",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -722,16 +742,6 @@
       "count": 5
     },
     {
-      "empresa_id": "88",
-      "nombre_empresa": "KUSHKI SA",
-      "rut": "1792574218001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 5
-    },
-    {
       "empresa_id": "229",
       "nombre_empresa": "Atlas Desarrollos",
       "rut": "EGH03012742A",
@@ -775,16 +785,6 @@
       "empresa_id": "2030",
       "nombre_empresa": "PACIFIC NUTRITION",
       "rut": "76290153-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
-      "empresa_id": "2021",
-      "nombre_empresa": "NUAM",
-      "rut": "77726203-3",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1412,6 +1412,16 @@
       "count": 3
     },
     {
+      "empresa_id": "278",
+      "nombre_empresa": "CORPORATIVO AGROINDUSTRIAL ALTEX",
+      "rut": "CAA090416JI3",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 3
+    },
+    {
       "empresa_id": "2002",
       "nombre_empresa": "INMOBILIARIA BUSTAMANTE",
       "rut": "76522417-9",
@@ -1612,9 +1622,29 @@
       "count": 2
     },
     {
+      "empresa_id": "2091",
+      "nombre_empresa": "SERVICIOS DE SALUD OCUPACIONAL SPA",
+      "rut": "76156793-4",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "2095",
       "nombre_empresa": "NDU INGENIERIA LTDA",
       "rut": "78731270-5",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
+      "empresa_id": "2096",
+      "nombre_empresa": "Proyectos y Servicios Ambientales SPA",
+      "rut": "76696879-1",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2092,9 +2122,9 @@
       "count": 2
     },
     {
-      "empresa_id": "278",
-      "nombre_empresa": "CORPORATIVO AGROINDUSTRIAL ALTEX",
-      "rut": "CAA090416JI3",
+      "empresa_id": "291",
+      "nombre_empresa": "PERCEPTA",
+      "rut": "PCL121128TW4",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2462,26 +2492,6 @@
       "count": 1
     },
     {
-      "empresa_id": "2091",
-      "nombre_empresa": "SERVICIOS DE SALUD OCUPACIONAL SPA",
-      "rut": "76156793-4",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "2096",
-      "nombre_empresa": "Proyectos y Servicios Ambientales SPA",
-      "rut": "76696879-1",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "2097",
       "nombre_empresa": "INMOBILIARIA FERMIN VIVACETA SPA",
       "rut": "77565261-6",
@@ -2815,6 +2825,26 @@
       "empresa_id": "1122",
       "nombre_empresa": "INDUSTRIAS METALICAS METAL PARTS PERU E.I.R.L.",
       "rut": "20605512373",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "964",
+      "nombre_empresa": "FUNDACION PEDRO Y ANGELICA DE OSMA GILDEMEISTER",
+      "rut": "20106730467",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1126",
+      "nombre_empresa": "GAF COMPUTERS & SYSTEMS S.A.",
+      "rut": "20425619919",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3582,6 +3612,16 @@
       "count": 1
     },
     {
+      "empresa_id": "1805",
+      "nombre_empresa": "PROSEGUR TECNOLOGIA SAS",
+      "rut": "830025104",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "92",
       "nombre_empresa": "Madison Performance Group",
       "rut": "134141712",
@@ -3875,16 +3915,6 @@
       "empresa_id": "290",
       "nombre_empresa": "INMOBILIARIA POPS MEXICO",
       "rut": "IPM200123M64",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 1
-    },
-    {
-      "empresa_id": "291",
-      "nombre_empresa": "PERCEPTA",
-      "rut": "PCL121128TW4",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
