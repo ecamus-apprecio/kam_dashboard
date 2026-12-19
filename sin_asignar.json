@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:45:21.352239+00:00",
+  "generated_at": "2026-12-19T04:39:16.423302+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -9,7 +9,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 91
+      "count": 82
     },
     {
       "empresa_id": "114",
@@ -532,16 +532,6 @@
       "count": 6
     },
     {
-      "empresa_id": "533",
-      "nombre_empresa": "Fidetech",
-      "rut": "9015865580",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 6
-    },
-    {
       "empresa_id": "1052",
       "nombre_empresa": "SOFTCARIBBEAN S.A.S",
       "rut": "9002300040",
@@ -648,6 +638,16 @@
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
+      "empresa_id": "533",
+      "nombre_empresa": "Fidetech",
+      "rut": "9015865580",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 5
     },
@@ -949,6 +949,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
+      "empresa_id": "1719",
+      "nombre_empresa": "LABYES DE COLOMBIA S.A.S",
+      "rut": "9017627116",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
       "count": 4
     },
     {
@@ -1289,16 +1299,6 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "count": 3
-    },
-    {
-      "empresa_id": "1719",
-      "nombre_empresa": "LABYES DE COLOMBIA S.A.S",
-      "rut": "9017627116",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
       "count": 3
     },
     {
@@ -1895,6 +1895,16 @@
       "empresa_id": "1717",
       "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
       "rut": "9017296348",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
+      "empresa_id": "1689",
+      "nombre_empresa": "ASTRO SERVICIOS SAS",
+      "rut": "9000581771",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2852,6 +2862,26 @@
       "count": 1
     },
     {
+      "empresa_id": "1102",
+      "nombre_empresa": "DISECOM S.A.C.",
+      "rut": "20516506114",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1101",
+      "nombre_empresa": "PROYECTO Y GESTION SERVICIOS INTEGRALES S.A.C",
+      "rut": "20509235920",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "666",
       "nombre_empresa": "Cy Send",
       "rut": "555555555",
@@ -3272,16 +3302,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1689",
-      "nombre_empresa": "ASTRO SERVICIOS SAS",
-      "rut": "9000581771",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1743",
       "nombre_empresa": "COLOMBIANA DE COMERCIO S.A",
       "rut": "8909009431",
@@ -3622,6 +3642,16 @@
       "count": 1
     },
     {
+      "empresa_id": "1840",
+      "nombre_empresa": "CATV NETWORK LATAM S.A.S",
+      "rut": "9008693751",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "92",
       "nombre_empresa": "Madison Performance Group",
       "rut": "134141712",
@@ -3941,7 +3971,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2730.0
+      "usuarios_incentivados": 2728.0
     },
     {
       "empresa_id": "343",
@@ -3951,7 +3981,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1935.0
+      "usuarios_incentivados": 1918.0
     },
     {
       "empresa_id": "1",
@@ -3961,7 +3991,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1596.0
+      "usuarios_incentivados": 1597.0
     },
     {
       "empresa_id": "279",
@@ -3971,7 +4001,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1062.0
+      "usuarios_incentivados": 1319.0
     },
     {
       "empresa_id": "620",
@@ -3991,7 +4021,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 875.0
+      "usuarios_incentivados": 914.0
     },
     {
       "empresa_id": "234",
@@ -4011,7 +4041,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 520.0
+      "usuarios_incentivados": 519.0
     },
     {
       "empresa_id": "434",
@@ -4021,7 +4051,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 492.0
+      "usuarios_incentivados": 506.0
     },
     {
       "empresa_id": "1846",
@@ -4041,7 +4071,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 462.0
+      "usuarios_incentivados": 449.0
     },
     {
       "empresa_id": "60",
@@ -4081,7 +4111,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 242.0
+      "usuarios_incentivados": 243.0
     },
     {
       "empresa_id": "2084",
@@ -4174,6 +4204,16 @@
       "usuarios_incentivados": 127.0
     },
     {
+      "empresa_id": "1112",
+      "nombre_empresa": "Q.P.R. SAC",
+      "rut": "20524045843",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 121.0
+    },
+    {
       "empresa_id": "79",
       "nombre_empresa": "NTT-DATA ECUADOR S.A.",
       "rut": "1793207896001",
@@ -4182,6 +4222,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 121.0
+    },
+    {
+      "empresa_id": "861",
+      "nombre_empresa": "Habla Latam",
+      "rut": "20610759069",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 115.0
     },
     {
       "empresa_id": "849",
@@ -4214,6 +4264,16 @@
       "usuarios_incentivados": 94.0
     },
     {
+      "empresa_id": "261",
+      "nombre_empresa": "COFLEX",
+      "rut": "COF980508MD4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 89.0
+    },
+    {
       "empresa_id": "89",
       "nombre_empresa": "CALBAQ S.A.",
       "rut": "0990135630001",
@@ -4222,16 +4282,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 87.0
-    },
-    {
-      "empresa_id": "861",
-      "nombre_empresa": "Habla Latam",
-      "rut": "20610759069",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 86.0
     },
     {
       "empresa_id": "1748",
@@ -4262,16 +4312,6 @@
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 74.0
-    },
-    {
-      "empresa_id": "261",
-      "nombre_empresa": "COFLEX",
-      "rut": "COF980508MD4",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 73.0
     },
     {
       "empresa_id": "2054",
@@ -4344,6 +4384,16 @@
       "usuarios_incentivados": 46.0
     },
     {
+      "empresa_id": "275",
+      "nombre_empresa": "AIRLIFE",
+      "rut": "GAM090724AV6",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 46.0
+    },
+    {
       "empresa_id": "15",
       "nombre_empresa": "SIIGO",
       "rut": "992560754001",
@@ -4354,6 +4404,16 @@
       "usuarios_incentivados": 43.0
     },
     {
+      "empresa_id": "88",
+      "nombre_empresa": "KUSHKI SA",
+      "rut": "1792574218001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "usuarios_incentivados": 42.0
+    },
+    {
       "empresa_id": "23",
       "nombre_empresa": "Siemens S.A",
       "rut": "1790219526001",
@@ -4361,17 +4421,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "cbocanegra@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 43.0
-    },
-    {
-      "empresa_id": "275",
-      "nombre_empresa": "AIRLIFE",
-      "rut": "GAM090724AV6",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 43.0
+      "usuarios_incentivados": 42.0
     },
     {
       "empresa_id": "290",
@@ -4424,16 +4474,6 @@
       "usuarios_incentivados": 38.0
     },
     {
-      "empresa_id": "88",
-      "nombre_empresa": "KUSHKI SA",
-      "rut": "1792574218001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 37.0
-    },
-    {
       "empresa_id": "278",
       "nombre_empresa": "CORPORATIVO AGROINDUSTRIAL ALTEX",
       "rut": "CAA090416JI3",
@@ -4458,6 +4498,16 @@
       "nombre_empresa": "Ventus",
       "rut": "99522260-4",
       "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 34.0
+    },
+    {
+      "empresa_id": "1061",
+      "nombre_empresa": "EXPERTIA CAPITAL GROUP S.A.C.",
+      "rut": "20537563363",
+      "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
@@ -4524,6 +4574,26 @@
       "usuarios_incentivados": 28.0
     },
     {
+      "empresa_id": "263",
+      "nombre_empresa": "REHAU INDUSTRIAL SOLUTIONS MEXICO",
+      "rut": "RIS2507072Q3",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 28.0
+    },
+    {
+      "empresa_id": "2067",
+      "nombre_empresa": "Centro de Atención Odontológica Norden",
+      "rut": "76059493-8",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 27.0
+    },
+    {
       "empresa_id": "267",
       "nombre_empresa": "NEXT VEGETALES",
       "rut": "NVE070227AZ6",
@@ -4574,22 +4644,22 @@
       "usuarios_incentivados": 23.0
     },
     {
-      "empresa_id": "2067",
-      "nombre_empresa": "Centro de Atención Odontológica Norden",
-      "rut": "76059493-8",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 21.0
-    },
-    {
       "empresa_id": "758",
       "nombre_empresa": "Medifarma  - Comercial",
       "rut": "20100018625",
       "pais": "Perú",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 21.0
+    },
+    {
+      "empresa_id": "893",
+      "nombre_empresa": "CAJA TRUJILLO",
+      "rut": "20132243230",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 21.0
     },
@@ -4608,16 +4678,6 @@
       "nombre_empresa": "CONSTRUCTORA VALKO",
       "rut": "83145600-0",
       "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
-    },
-    {
-      "empresa_id": "893",
-      "nombre_empresa": "CAJA TRUJILLO",
-      "rut": "20132243230",
-      "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
@@ -4694,6 +4754,16 @@
       "usuarios_incentivados": 17.0
     },
     {
+      "empresa_id": "1122",
+      "nombre_empresa": "INDUSTRIAS METALICAS METAL PARTS PERU E.I.R.L.",
+      "rut": "20605512373",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 16.0
+    },
+    {
       "empresa_id": "22",
       "nombre_empresa": "KASKEY ECUADOR",
       "rut": "1793045901001",
@@ -4744,6 +4814,16 @@
       "usuarios_incentivados": 14.0
     },
     {
+      "empresa_id": "2005",
+      "nombre_empresa": "SOCIAS INMOBILIARIAS",
+      "rut": "78095861-8",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 13.0
+    },
+    {
       "empresa_id": "2063",
       "nombre_empresa": "HASARD Y POLLACK SPA",
       "rut": "77266614-4",
@@ -4770,16 +4850,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
-    },
-    {
-      "empresa_id": "2005",
-      "nombre_empresa": "SOCIAS INMOBILIARIAS",
-      "rut": "78095861-8",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 12.0
     },
@@ -4928,6 +4998,16 @@
       "nombre_empresa": "Fika Express Rancagua",
       "rut": "78228769-9",
       "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 8.0
+    },
+    {
+      "empresa_id": "1111",
+      "nombre_empresa": "TYM INGENIEROS E.I.R.L.",
+      "rut": "20478102217",
+      "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
@@ -5094,13 +5174,13 @@
       "usuarios_incentivados": 5.0
     },
     {
-      "empresa_id": "263",
-      "nombre_empresa": "REHAU INDUSTRIAL SOLUTIONS MEXICO",
-      "rut": "RIS2507072Q3",
-      "pais": "México",
+      "empresa_id": "1116",
+      "nombre_empresa": "GSP INGENIERIA Y CONSTRUCCION SAC",
+      "rut": "20518153197",
+      "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
+      "redistribuido_a": "KAM",
       "usuarios_incentivados": 5.0
     },
     {
@@ -5294,6 +5374,16 @@
       "usuarios_incentivados": 3.0
     },
     {
+      "empresa_id": "270",
+      "nombre_empresa": "XTRA",
+      "rut": "XCN6707142Q7",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 3.0
+    },
+    {
       "empresa_id": "1744",
       "nombre_empresa": "COMERCIAL SEKIP KAYA LIMITADA",
       "rut": "76630803-1",
@@ -5454,6 +5544,16 @@
       "usuarios_incentivados": 1.0
     },
     {
+      "empresa_id": "2055",
+      "nombre_empresa": "SK COMERCIAL SPA",
+      "rut": "99999999-9",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
       "empresa_id": "2073",
       "nombre_empresa": "MACO TATTERSALL S.A.",
       "rut": "77078261-9",
@@ -5497,16 +5597,6 @@
       "empresa_id": "1048",
       "nombre_empresa": "KARLA YENNIFER ALIAGA CHAVEZ- HOCHSCHILD",
       "rut": "76302345",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
-    },
-    {
-      "empresa_id": "1061",
-      "nombre_empresa": "EXPERTIA CAPITAL GROUP S.A.C.",
-      "rut": "20537563363",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -5567,6 +5657,16 @@
       "empresa_id": "1110",
       "nombre_empresa": "PRAMA INGENIEROS S.A.C.",
       "rut": "20260933419",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "1120",
+      "nombre_empresa": "CREACIONES TEXTILES AYM S.A.C.",
+      "rut": "20604926484",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
