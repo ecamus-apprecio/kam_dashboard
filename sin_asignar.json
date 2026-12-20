@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:03:06.713741+00:00",
+  "generated_at": "2026-12-20T04:27:57.087162+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -1734,7 +1734,7 @@
     {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
+      "rut": "20.548.977.585",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1788,16 +1788,6 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "801",
-      "nombre_empresa": "DAYVO SISTEMAS COLOMBIA SAS",
-      "rut": "9011939174",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 2
     },
@@ -3322,6 +3312,16 @@
       "count": 1
     },
     {
+      "empresa_id": "801",
+      "nombre_empresa": "DAYVO SISTEMAS COLOMBIA SAS",
+      "rut": "9011939174",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "1660",
       "nombre_empresa": "UNIVERSIDAD CES",
       "rut": "8909840026",
@@ -4021,7 +4021,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 914.0
+      "usuarios_incentivados": 911.0
     },
     {
       "empresa_id": "234",
@@ -4051,7 +4051,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 506.0
+      "usuarios_incentivados": 501.0
     },
     {
       "empresa_id": "1846",
@@ -4071,7 +4071,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 449.0
+      "usuarios_incentivados": 448.0
     },
     {
       "empresa_id": "60",
@@ -4081,7 +4081,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 391.0
+      "usuarios_incentivados": 373.0
     },
     {
       "empresa_id": "686",
@@ -4404,16 +4404,6 @@
       "usuarios_incentivados": 43.0
     },
     {
-      "empresa_id": "88",
-      "nombre_empresa": "KUSHKI SA",
-      "rut": "1792574218001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 42.0
-    },
-    {
       "empresa_id": "23",
       "nombre_empresa": "Siemens S.A",
       "rut": "1790219526001",
@@ -4444,6 +4434,16 @@
       "usuarios_incentivados": 40.0
     },
     {
+      "empresa_id": "901",
+      "nombre_empresa": "UPN CAMPAÑAS POSGRADO",
+      "rut": "20215276024",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 39.0
+    },
+    {
       "empresa_id": "210",
       "nombre_empresa": "Be Exponential",
       "rut": "DSW220805EJ6",
@@ -4454,13 +4454,13 @@
       "usuarios_incentivados": 39.0
     },
     {
-      "empresa_id": "901",
-      "nombre_empresa": "UPN CAMPAÑAS POSGRADO",
-      "rut": "20215276024",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
+      "empresa_id": "88",
+      "nombre_empresa": "KUSHKI SA",
+      "rut": "1792574218001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
       "usuarios_incentivados": 38.0
     },
     {
@@ -5107,6 +5107,16 @@
       "empresa_id": "1046",
       "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
       "rut": "20609298589",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1109",
+      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
+      "rut": "20604278580",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
