@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:53:50.649372+00:00",
+  "generated_at": "2026-12-21T14:43:24.290377+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -39,7 +39,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 32
+      "count": 34
     },
     {
       "empresa_id": "505",
@@ -454,7 +454,7 @@
     {
       "empresa_id": "1603",
       "nombre_empresa": "IMPORMEDICAL EQUIPOS Y SUMINISTROS MEDICOS S A",
-      "rut": "9002610899",
+      "rut": "9.002.610.899",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1734,7 +1734,7 @@
     {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20.548.977.585",
+      "rut": "20548977585",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2502,6 +2502,16 @@
       "count": 1
     },
     {
+      "empresa_id": "2098",
+      "nombre_empresa": "INVERSIONES ICA LIMITADA",
+      "rut": "76168392-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "661",
       "nombre_empresa": "Bonda",
       "rut": "20609428253",
@@ -2874,7 +2884,7 @@
     {
       "empresa_id": "666",
       "nombre_empresa": "Cy Send",
-      "rut": "555555555",
+      "rut": "555.555.555",
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
