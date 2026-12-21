@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:19:54.215699+00:00",
+  "generated_at": "2026-12-21T04:53:50.649372+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -4444,6 +4444,16 @@
       "usuarios_incentivados": 39.0
     },
     {
+      "empresa_id": "1113",
+      "nombre_empresa": "CONSORCIO AIRBUS S.A.C.",
+      "rut": "20614562871",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 39.0
+    },
+    {
       "empresa_id": "210",
       "nombre_empresa": "Be Exponential",
       "rut": "DSW220805EJ6",
@@ -4644,16 +4654,6 @@
       "usuarios_incentivados": 23.0
     },
     {
-      "empresa_id": "758",
-      "nombre_empresa": "Medifarma  - Comercial",
-      "rut": "20100018625",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 21.0
-    },
-    {
       "empresa_id": "893",
       "nombre_empresa": "CAJA TRUJILLO",
       "rut": "20132243230",
@@ -4702,6 +4702,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 19.0
+    },
+    {
+      "empresa_id": "758",
+      "nombre_empresa": "Medifarma  - Comercial",
+      "rut": "20100018625",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "2091",
@@ -4774,6 +4784,16 @@
       "usuarios_incentivados": 16.0
     },
     {
+      "empresa_id": "1581",
+      "nombre_empresa": "FR Group Corredores de Seguros",
+      "rut": "79619240-2",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 15.0
+    },
+    {
       "empresa_id": "2088",
       "nombre_empresa": "Actega Chile",
       "rut": "77340880-7",
@@ -4782,16 +4802,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 15.0
-    },
-    {
-      "empresa_id": "1581",
-      "nombre_empresa": "FR Group Corredores de Seguros",
-      "rut": "79619240-2",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "841",
