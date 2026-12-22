@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:09:56.392494+00:00",
+  "generated_at": "2026-12-22T16:33:56.314430+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -832,6 +832,16 @@
       "count": 4
     },
     {
+      "empresa_id": "2063",
+      "nombre_empresa": "HASARD Y POLLACK SPA",
+      "rut": "77266614-4",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
       "empresa_id": "690",
       "nombre_empresa": "TM Gestion inmobiliaria",
       "rut": "20549790373",
@@ -1082,6 +1092,16 @@
       "count": 3
     },
     {
+      "empresa_id": "2017",
+      "nombre_empresa": "Loopon",
+      "rut": "78095526-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
       "empresa_id": "2051",
       "nombre_empresa": "Ventus",
       "rut": "99522260-4",
@@ -1095,16 +1115,6 @@
       "empresa_id": "2054",
       "nombre_empresa": "Space and Brand",
       "rut": "76145643-1",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 3
-    },
-    {
-      "empresa_id": "2063",
-      "nombre_empresa": "HASARD Y POLLACK SPA",
-      "rut": "77266614-4",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1305,6 +1315,16 @@
       "empresa_id": "1547",
       "nombre_empresa": "COMERCIALIZADORA DISFRUVER S.A.S.",
       "rut": "900135976",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
+      "empresa_id": "1625",
+      "nombre_empresa": "GRUPO DIMEO S A S",
+      "rut": "9010255330",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1535,16 +1555,6 @@
       "empresa_id": "2006",
       "nombre_empresa": "MDL AUTOS",
       "rut": "77704290-4",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "2017",
-      "nombre_empresa": "Loopon",
-      "rut": "78095526-0",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2602,6 +2612,26 @@
       "count": 1
     },
     {
+      "empresa_id": "2100",
+      "nombre_empresa": "MOVILOGIX TRANSPORTE Y LOGISTICA",
+      "rut": "78070783-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "2101",
+      "nombre_empresa": "MERIDIANO CERO SPA",
+      "rut": "78478162-3",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "661",
       "nombre_empresa": "Bonda",
       "rut": "20609428253",
@@ -3258,16 +3288,6 @@
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "1625",
-      "nombre_empresa": "GRUPO DIMEO S A S",
-      "rut": "9010255330",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 1
     },
