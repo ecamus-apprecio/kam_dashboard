@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:26:47.572496+00:00",
+  "generated_at": "2026-12-22T06:09:56.392494+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -562,6 +562,16 @@
       "count": 6
     },
     {
+      "empresa_id": "1638",
+      "nombre_empresa": "BOLSA DE VALORES DE COLOMBIA S A",
+      "rut": "830085426",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 6
+    },
+    {
       "empresa_id": "1052",
       "nombre_empresa": "SOFTCARIBBEAN S.A.S",
       "rut": "9002300040",
@@ -735,16 +745,6 @@
       "empresa_id": "1657",
       "nombre_empresa": "GASCO COLOMBIA_MERCADEO",
       "rut": "900335279",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 5
-    },
-    {
-      "empresa_id": "1638",
-      "nombre_empresa": "BOLSA DE VALORES DE COLOMBIA S A",
-      "rut": "830085426",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2162,6 +2162,16 @@
       "count": 2
     },
     {
+      "empresa_id": "277",
+      "nombre_empresa": "BLC COLOMBIA S.A.S.",
+      "rut": "XEXX010101000",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 2
+    },
+    {
       "empresa_id": "272",
       "nombre_empresa": "MAXI",
       "rut": "MAX210622F6A",
@@ -2622,6 +2632,16 @@
       "count": 1
     },
     {
+      "empresa_id": "927",
+      "nombre_empresa": "YAPE-AREAS",
+      "rut": "20100047218",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "850",
       "nombre_empresa": "RENZO COSTA SAC",
       "rut": "20138998780",
@@ -2935,6 +2955,16 @@
       "empresa_id": "1078",
       "nombre_empresa": "DACOMPANY SAC",
       "rut": "20603113013",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1062",
+      "nombre_empresa": "EXPERTIA S.A.C.",
+      "rut": "20507859985",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3742,6 +3772,16 @@
       "count": 1
     },
     {
+      "empresa_id": "1849",
+      "nombre_empresa": "GEOKOL PROYECTOS DE INGENIERIA SAS",
+      "rut": "9016206119",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "92",
       "nombre_empresa": "Madison Performance Group",
       "rut": "134141712",
@@ -3962,16 +4002,6 @@
       "count": 1
     },
     {
-      "empresa_id": "277",
-      "nombre_empresa": "BLC COLOMBIA S.A.S.",
-      "rut": "XEXX010101000",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 1
-    },
-    {
       "empresa_id": "280",
       "nombre_empresa": "CHAMPIÑONES RIOXAL",
       "rut": "CRF1212114A9",
@@ -4080,6 +4110,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 1
+    },
+    {
+      "empresa_id": "293",
+      "nombre_empresa": "REPRSENTACIONES LABIN MEXICO, S.A. DE C.V.",
+      "rut": "RLM930604PL6",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
     }
   ],
   "usuarios_sin_asignar": [
@@ -4101,7 +4141,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1918.0
+      "usuarios_incentivados": 1917.0
     },
     {
       "empresa_id": "1",
@@ -4291,7 +4331,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 135.0
+      "usuarios_incentivados": 149.0
     },
     {
       "empresa_id": "281",
@@ -4351,7 +4391,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 115.0
+      "usuarios_incentivados": 117.0
     },
     {
       "empresa_id": "849",
@@ -4374,6 +4414,16 @@
       "usuarios_incentivados": 109.0
     },
     {
+      "empresa_id": "261",
+      "nombre_empresa": "COFLEX",
+      "rut": "COF980508MD4",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 102.0
+    },
+    {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
       "rut": "20548977585",
@@ -4382,16 +4432,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 94.0
-    },
-    {
-      "empresa_id": "261",
-      "nombre_empresa": "COFLEX",
-      "rut": "COF980508MD4",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 89.0
     },
     {
       "empresa_id": "89",
@@ -4432,6 +4472,16 @@
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 74.0
+    },
+    {
+      "empresa_id": "278",
+      "nombre_empresa": "CORPORATIVO AGROINDUSTRIAL ALTEX",
+      "rut": "CAA090416JI3",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 69.0
     },
     {
       "empresa_id": "2054",
@@ -4514,6 +4564,16 @@
       "usuarios_incentivados": 46.0
     },
     {
+      "empresa_id": "2098",
+      "nombre_empresa": "INVERSIONES ICA LIMITADA",
+      "rut": "76168392-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 44.0
+    },
+    {
       "empresa_id": "15",
       "nombre_empresa": "SIIGO",
       "rut": "992560754001",
@@ -4532,6 +4592,16 @@
       "email_kam_en_empresas": "cbocanegra@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 42.0
+    },
+    {
+      "empresa_id": "1115",
+      "nombre_empresa": "UNO CARGO SAC",
+      "rut": "20600434021",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 41.0
     },
     {
       "empresa_id": "290",
@@ -4564,16 +4634,6 @@
       "usuarios_incentivados": 39.0
     },
     {
-      "empresa_id": "1113",
-      "nombre_empresa": "CONSORCIO AIRBUS S.A.C.",
-      "rut": "20614562871",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 39.0
-    },
-    {
       "empresa_id": "210",
       "nombre_empresa": "Be Exponential",
       "rut": "DSW220805EJ6",
@@ -4582,6 +4642,16 @@
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 39.0
+    },
+    {
+      "empresa_id": "1113",
+      "nombre_empresa": "CONSORCIO AIRBUS S.A.C.",
+      "rut": "20614562871",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "88",
@@ -4602,16 +4672,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 38.0
-    },
-    {
-      "empresa_id": "278",
-      "nombre_empresa": "CORPORATIVO AGROINDUSTRIAL ALTEX",
-      "rut": "CAA090416JI3",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 36.0
     },
     {
       "empresa_id": "1754",
@@ -4650,6 +4710,16 @@
       "pais": "Perú",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 34.0
+    },
+    {
+      "empresa_id": "1102",
+      "nombre_empresa": "DISECOM S.A.C.",
+      "rut": "20516506114",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 34.0
     },
@@ -4831,6 +4901,26 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
+      "usuarios_incentivados": 19.0
+    },
+    {
+      "empresa_id": "1118",
+      "nombre_empresa": "TV GLOBAL ENTERPRISE LTD S.A.C.",
+      "rut": "20604357625",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 19.0
+    },
+    {
+      "empresa_id": "235",
+      "nombre_empresa": "H+Patrimonial",
+      "rut": "HSE080218RK5",
+      "pais": "México",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jtejada@dcanje.com",
+      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 18.0
     },
     {
@@ -4864,16 +4954,6 @@
       "usuarios_incentivados": 17.0
     },
     {
-      "empresa_id": "235",
-      "nombre_empresa": "H+Patrimonial",
-      "rut": "HSE080218RK5",
-      "pais": "México",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jtejada@dcanje.com",
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 17.0
-    },
-    {
       "empresa_id": "269",
       "nombre_empresa": "REVZEN GROUP",
       "rut": "RGR1604274X2",
@@ -4882,6 +4962,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 17.0
+    },
+    {
+      "empresa_id": "2088",
+      "nombre_empresa": "Actega Chile",
+      "rut": "77340880-7",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1122",
@@ -4914,14 +5004,14 @@
       "usuarios_incentivados": 15.0
     },
     {
-      "empresa_id": "2088",
-      "nombre_empresa": "Actega Chile",
-      "rut": "77340880-7",
+      "empresa_id": "2063",
+      "nombre_empresa": "HASARD Y POLLACK SPA",
+      "rut": "77266614-4",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 15.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "841",
@@ -4947,16 +5037,6 @@
       "empresa_id": "2005",
       "nombre_empresa": "SOCIAS INMOBILIARIAS",
       "rut": "78095861-8",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
-    },
-    {
-      "empresa_id": "2063",
-      "nombre_empresa": "HASARD Y POLLACK SPA",
-      "rut": "77266614-4",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -5144,6 +5224,16 @@
       "usuarios_incentivados": 8.0
     },
     {
+      "empresa_id": "1119",
+      "nombre_empresa": "QUALITEST INTERNATIONAL SERVICE S.A.C.",
+      "rut": "20428671016",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 8.0
+    },
+    {
       "empresa_id": "1121",
       "nombre_empresa": "HIPERDERECHO",
       "rut": "20551193099",
@@ -5168,6 +5258,16 @@
       "nombre_empresa": "MDL AUTOS",
       "rut": "77704290-4",
       "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 7.0
+    },
+    {
+      "empresa_id": "1109",
+      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
+      "rut": "20604278580",
+      "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
@@ -5237,16 +5337,6 @@
       "empresa_id": "1046",
       "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
       "rut": "20609298589",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
-    },
-    {
-      "empresa_id": "1109",
-      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
-      "rut": "20604278580",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -5664,6 +5754,16 @@
       "usuarios_incentivados": 2.0
     },
     {
+      "empresa_id": "562",
+      "nombre_empresa": "UFT",
+      "rut": "70884700-3",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
       "empresa_id": "1515",
       "nombre_empresa": "Topach",
       "rut": "76090951-3",
@@ -5704,6 +5804,16 @@
       "usuarios_incentivados": 1.0
     },
     {
+      "empresa_id": "2082",
+      "nombre_empresa": "Inmobiliaria y Desarrolladora El Remanso SpA",
+      "rut": "76320057-4",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
       "empresa_id": "2083",
       "nombre_empresa": "Agrícola san Pablo de vilcun spa",
       "rut": "78541620-1",
@@ -5724,12 +5834,12 @@
       "usuarios_incentivados": 1.0
     },
     {
-      "empresa_id": "562",
-      "nombre_empresa": "UFT",
-      "rut": "70884700-3",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "empresa_id": "964",
+      "nombre_empresa": "FUNDACION PEDRO Y ANGELICA DE OSMA GILDEMEISTER",
+      "rut": "20106730467",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 1.0
     },
@@ -5794,6 +5904,16 @@
       "usuarios_incentivados": 1.0
     },
     {
+      "empresa_id": "1078",
+      "nombre_empresa": "DACOMPANY SAC",
+      "rut": "20603113013",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
       "empresa_id": "1110",
       "nombre_empresa": "PRAMA INGENIEROS S.A.C.",
       "rut": "20260933419",
@@ -5807,6 +5927,16 @@
       "empresa_id": "1120",
       "nombre_empresa": "CREACIONES TEXTILES AYM S.A.C.",
       "rut": "20604926484",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "1126",
+      "nombre_empresa": "GAF COMPUTERS & SYSTEMS S.A.",
+      "rut": "20425619919",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
