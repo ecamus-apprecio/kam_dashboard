@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:26:50.305111+00:00",
+  "generated_at": "2026-12-23T20:29:50.641796+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -59,7 +59,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 24
+      "count": 25
     },
     {
       "empresa_id": "58",
@@ -90,6 +90,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 16
+    },
+    {
+      "empresa_id": "895",
+      "nombre_empresa": "Administrador - AUNA FUERZA",
+      "rut": "20550028515",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 15
     },
     {
       "empresa_id": "1368",
@@ -128,16 +138,6 @@
       "pais": "Perú",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "count": 14
-    },
-    {
-      "empresa_id": "895",
-      "nombre_empresa": "Administrador - AUNA FUERZA",
-      "rut": "20550028515",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 14
     },
@@ -362,6 +362,16 @@
       "count": 9
     },
     {
+      "empresa_id": "1409",
+      "nombre_empresa": "TIENDAS MEDICAS ESPECIALIZADAS SAS",
+      "rut": "9010904869",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 9
+    },
+    {
       "empresa_id": "79",
       "nombre_empresa": "NTT-DATA ECUADOR S.A.",
       "rut": "1793207896001",
@@ -370,6 +380,16 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 9
+    },
+    {
+      "empresa_id": "434",
+      "nombre_empresa": "Entel Call Center Outbound",
+      "rut": "96806980-2",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 8
     },
     {
       "empresa_id": "861",
@@ -422,16 +442,6 @@
       "count": 8
     },
     {
-      "empresa_id": "1409",
-      "nombre_empresa": "TIENDAS MEDICAS ESPECIALIZADAS SAS",
-      "rut": "9010904869",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 8
-    },
-    {
       "empresa_id": "1531",
       "nombre_empresa": "CORPOEDUCACION",
       "rut": "8300161450",
@@ -458,16 +468,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 7
-    },
-    {
-      "empresa_id": "434",
-      "nombre_empresa": "Entel Call Center Outbound",
-      "rut": "96806980-2",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 7
     },
@@ -535,6 +535,16 @@
       "empresa_id": "1748",
       "nombre_empresa": "RICOH CHILE S.A",
       "rut": "96513980-k",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 6
+    },
+    {
+      "empresa_id": "1957",
+      "nombre_empresa": "B&F",
+      "rut": "78.200.745-9",
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
@@ -802,16 +812,6 @@
       "count": 4
     },
     {
-      "empresa_id": "1957",
-      "nombre_empresa": "B&F",
-      "rut": "78.200.745-9",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
       "empresa_id": "2030",
       "nombre_empresa": "PACIFIC NUTRITION",
       "rut": "76290153-6",
@@ -835,6 +835,16 @@
       "empresa_id": "2045",
       "nombre_empresa": "GLC COMERCIAL",
       "rut": "78739210-5",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
+      "empresa_id": "2054",
+      "nombre_empresa": "Space and Brand",
+      "rut": "76145643-1",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1002,6 +1012,26 @@
       "count": 4
     },
     {
+      "empresa_id": "1689",
+      "nombre_empresa": "ASTRO SERVICIOS SAS",
+      "rut": "9000581771",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
+      "empresa_id": "1750",
+      "nombre_empresa": "VAMOS APP S.A.S.",
+      "rut": "9019581363",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 4
+    },
+    {
       "empresa_id": "1777",
       "nombre_empresa": "EXELTIS S A S",
       "rut": "9007164524",
@@ -1132,16 +1162,6 @@
       "count": 3
     },
     {
-      "empresa_id": "2054",
-      "nombre_empresa": "Space and Brand",
-      "rut": "76145643-1",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 3
-    },
-    {
       "empresa_id": "2075",
       "nombre_empresa": "COMERCIALIZADORA LOS ROBLES LTDA",
       "rut": "96692040-8",
@@ -1198,6 +1218,16 @@
       "pais": "Perú",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
+      "empresa_id": "894",
+      "nombre_empresa": "CODELPA PERU S.A.C.",
+      "rut": "20548977585",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 3
     },
@@ -1385,16 +1415,6 @@
       "empresa_id": "1742",
       "nombre_empresa": "CELERITY FIBER S.A.S.",
       "rut": "9013442635",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 3
-    },
-    {
-      "empresa_id": "1750",
-      "nombre_empresa": "VAMOS APP S.A.S.",
-      "rut": "9019581363",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1612,6 +1632,16 @@
       "count": 2
     },
     {
+      "empresa_id": "2040",
+      "nombre_empresa": "SPV Educamos Chile SPA",
+      "rut": "78083565-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "1074",
       "nombre_empresa": "Logis Fashion",
       "rut": "96.653.770-1",
@@ -1712,6 +1742,16 @@
       "count": 2
     },
     {
+      "empresa_id": "2106",
+      "nombre_empresa": "COTRANS LTDA",
+      "rut": "76006020\t-8",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "888",
       "nombre_empresa": "UPC CAMPAÑAS POST GRADO",
       "rut": "20211614545",
@@ -1802,16 +1842,6 @@
       "count": 2
     },
     {
-      "empresa_id": "894",
-      "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
       "empresa_id": "902",
       "nombre_empresa": "Prueba CHOCOLATES DE PERU",
       "rut": "20514584789",
@@ -1825,6 +1855,16 @@
       "empresa_id": "1048",
       "nombre_empresa": "KARLA YENNIFER ALIAGA CHAVEZ- HOCHSCHILD",
       "rut": "76302345",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
+      "empresa_id": "1109",
+      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
+      "rut": "20604278580",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1975,16 +2015,6 @@
       "empresa_id": "1717",
       "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
       "rut": "9017296348",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "1689",
-      "nombre_empresa": "ASTRO SERVICIOS SAS",
-      "rut": "9000581771",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2378,16 +2408,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "2040",
-      "nombre_empresa": "SPV Educamos Chile SPA",
-      "rut": "78083565-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 1
     },
@@ -2832,16 +2852,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1109",
-      "nombre_empresa": "MTC SERVICIOS GENERALES S.A.C.",
-      "rut": "20604278580",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1110",
       "nombre_empresa": "PRAMA INGENIEROS S.A.C.",
       "rut": "20260933419",
@@ -2995,6 +3005,66 @@
       "empresa_id": "1128",
       "nombre_empresa": "ROANDECON SAC",
       "rut": "20610625062",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1130",
+      "nombre_empresa": "ZIPPAK PERU S.A.C.",
+      "rut": "20551739661",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1131",
+      "nombre_empresa": "BRAVOSOFT S.A.C",
+      "rut": "20616173759",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1132",
+      "nombre_empresa": "CARRIER & ENTERPRISE NETWORK SOLUTIONS SAC",
+      "rut": "20603657862",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1133",
+      "nombre_empresa": "MAYORISTA DE COMBUSTIBLES PERÚ S.A.C.",
+      "rut": "20612724602",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1129",
+      "nombre_empresa": "PROAKTIO CONSULTORIA EMPRESARIAL S.A.C.",
+      "rut": "20603422521",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1134",
+      "nombre_empresa": "THI-CAT IMPORTACIONES S.A.C.",
+      "rut": "20608516558",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
