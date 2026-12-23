@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:31:31.033581+00:00",
+  "generated_at": "2026-12-23T13:26:50.305111+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -1214,7 +1214,7 @@
     {
       "empresa_id": "1571",
       "nombre_empresa": "Profesionales del Helado SAS",
-      "rut": "9.004.389.070",
+      "rut": "9004389070",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:31:31.033581+00:00",
+  "generated_at": "2026-12-23T13:26:50.305111+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -14,8 +14,8 @@
         "Chile": {
           "flag": "🇨🇱",
           "ejecutivos": 5,
-          "tickets_mensual": 538.23,
-          "tickets_exec": 107.65,
+          "tickets_mensual": 538.31,
+          "tickets_exec": 107.66,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
@@ -43,7 +43,7 @@
             {
               "nombre": "Benjamin Castro",
               "correo": "bcastro@apprecio.com",
-              "tickets_mensual": 110.06,
+              "tickets_mensual": 110.14,
               "reuniones_mensual": 0,
               "total_clientes": 99.4,
               "usuarios_total": 57410.6
@@ -69,8 +69,8 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 5,
-          "tickets_mensual": 379.15,
-          "tickets_exec": 75.83,
+          "tickets_mensual": 379.38,
+          "tickets_exec": 75.88,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
@@ -106,7 +106,7 @@
             {
               "nombre": "Andersson Leon",
               "correo": "aleon@apprecio.com",
-              "tickets_mensual": 41.92,
+              "tickets_mensual": 42.08,
               "reuniones_mensual": 0,
               "total_clientes": 97.4,
               "usuarios_total": 0.0
@@ -114,7 +114,7 @@
             {
               "nombre": "Felipe Ospina",
               "correo": "fospina@apprecio.com",
-              "tickets_mensual": 39.38,
+              "tickets_mensual": 39.46,
               "reuniones_mensual": 0,
               "total_clientes": 89.4,
               "usuarios_total": 0.0
@@ -307,22 +307,22 @@
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 1,
-          "tickets_mensual": 72.15,
-          "tickets_exec": 72.15,
+          "tickets_mensual": 72.31,
+          "tickets_exec": 72.31,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
-          "clientes_exec": 109.0,
-          "total_clientes": 109,
+          "clientes_exec": 110.0,
+          "total_clientes": 110,
           "usuarios_total": 0,
           "usuarios_exec": 0.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Paula Montoya",
               "correo": "pmontoya@apprecio.com",
-              "tickets_mensual": 72.15,
+              "tickets_mensual": 72.31,
               "reuniones_mensual": 0,
-              "total_clientes": 109.0,
+              "total_clientes": 110.0,
               "usuarios_total": 0.0
             }
           ]
