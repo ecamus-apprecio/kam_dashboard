@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:59:04.012284+00:00",
+  "generated_at": "2026-12-24T18:31:34.208807+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -492,6 +492,16 @@
       "count": 7
     },
     {
+      "empresa_id": "1493",
+      "nombre_empresa": "COMPAÑIA ASEGURADORA DE FIANZAS S A",
+      "rut": "8600703749",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 7
+    },
+    {
       "empresa_id": "1583",
       "nombre_empresa": "ALIMENTOS PROVERCOL SAS",
       "rut": "900557006",
@@ -548,6 +558,16 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 6
+    },
+    {
+      "empresa_id": "2029",
+      "nombre_empresa": "DUMMY",
+      "rut": "76932696-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 6
     },
@@ -612,16 +632,6 @@
       "count": 6
     },
     {
-      "empresa_id": "1493",
-      "nombre_empresa": "COMPAÑIA ASEGURADORA DE FIANZAS S A",
-      "rut": "8600703749",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 6
-    },
-    {
       "empresa_id": "1679",
       "nombre_empresa": "PERPLEX GROUP COLOMBIA S.A.S",
       "rut": "9013903829",
@@ -668,16 +678,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 5
-    },
-    {
-      "empresa_id": "2029",
-      "nombre_empresa": "DUMMY",
-      "rut": "76932696-0",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 5
     },
@@ -1068,6 +1068,16 @@
       "pais": "México",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
+      "redistribuido_a": "Full Cycle",
+      "count": 4
+    },
+    {
+      "empresa_id": "279",
+      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
+      "rut": "EME880309SK5",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 4
     },
@@ -1468,6 +1478,16 @@
       "pais": "México",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "Full Cycle",
+      "count": 3
+    },
+    {
+      "empresa_id": "285",
+      "nombre_empresa": "CONSOLIDACION LOGISTICA E INMOBILIARIA S.A. de C.V",
+      "rut": "CLI980629266",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 3
     },
@@ -2092,6 +2112,16 @@
       "count": 2
     },
     {
+      "empresa_id": "1811",
+      "nombre_empresa": "OPENVERSUM COLOMBIA S.A.S",
+      "rut": "9017134026",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "1817",
       "nombre_empresa": "INFRAESTRUCTURA DIGITAL SAS",
       "rut": "9004227984",
@@ -2099,6 +2129,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
+      "count": 2
+    },
+    {
+      "empresa_id": "1829",
+      "nombre_empresa": "FEDERACION NACIONAL DE COMERCIANTES FENALCO",
+      "rut": "8600091619",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
       "count": 2
     },
     {
@@ -2215,16 +2255,6 @@
       "empresa_id": "272",
       "nombre_empresa": "MAXI",
       "rut": "MAX210622F6A",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 2
-    },
-    {
-      "empresa_id": "279",
-      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
-      "rut": "EME880309SK5",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2645,6 +2675,16 @@
       "empresa_id": "2107",
       "nombre_empresa": "Salud Financiera e inmobiliaria Spa",
       "rut": "78372286-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "2108",
+      "nombre_empresa": "METRICA SPA",
+      "rut": "78561520-4",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3075,6 +3115,16 @@
       "empresa_id": "1134",
       "nombre_empresa": "THI-CAT IMPORTACIONES S.A.C.",
       "rut": "20608516558",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
+      "empresa_id": "1037",
+      "nombre_empresa": "CJ TELECOM SAC",
+      "rut": "20505958111",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -3702,16 +3752,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1811",
-      "nombre_empresa": "OPENVERSUM COLOMBIA S.A.S",
-      "rut": "9017134026",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1812",
       "nombre_empresa": "ZIP PAK COLOMBIA SAS",
       "rut": "8110068401",
@@ -3748,16 +3788,6 @@
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "1829",
-      "nombre_empresa": "FEDERACION NACIONAL DE COMERCIANTES FENALCO",
-      "rut": "8600091619",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 1
     },
