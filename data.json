@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:15:28.753018+00:00",
+  "generated_at": "2026-12-24T09:59:04.012284+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -21,8 +21,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 113.4,
           "total_clientes": 567,
-          "usuarios_total": 182701.0,
-          "usuarios_exec": 36540.2,
+          "usuarios_total": 182639.0,
+          "usuarios_exec": 36527.8,
           "ejecutivos_detalle": [
             {
               "nombre": "Lorenzo Jamasmie",
@@ -30,7 +30,7 @@
               "tickets_mensual": 151.94,
               "reuniones_mensual": 0,
               "total_clientes": 110.8,
-              "usuarios_total": 40313.6
+              "usuarios_total": 40257.2
             },
             {
               "nombre": "Camilo Figueroa",
@@ -38,7 +38,7 @@
               "tickets_mensual": 115.55,
               "reuniones_mensual": 0,
               "total_clientes": 93.8,
-              "usuarios_total": 17659.6
+              "usuarios_total": 17654.2
             },
             {
               "nombre": "Benjamin Castro",
@@ -46,7 +46,7 @@
               "tickets_mensual": 110.78,
               "reuniones_mensual": 0,
               "total_clientes": 99.8,
-              "usuarios_total": 57410.6
+              "usuarios_total": 57341.2
             },
             {
               "nombre": "Benjamin Gonzalez",
@@ -54,7 +54,7 @@
               "tickets_mensual": 90.71,
               "reuniones_mensual": 0,
               "total_clientes": 109.8,
-              "usuarios_total": 57916.6
+              "usuarios_total": 58279.2
             },
             {
               "nombre": "Johanna Calzada",
@@ -62,7 +62,7 @@
               "tickets_mensual": 69.02,
               "reuniones_mensual": 0,
               "total_clientes": 155.8,
-              "usuarios_total": 9400.6
+              "usuarios_total": 9107.2
             }
           ]
         },
@@ -76,8 +76,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 92.8,
           "total_clientes": 464,
-          "usuarios_total": 45.0,
-          "usuarios_exec": 9.0,
+          "usuarios_total": 43.0,
+          "usuarios_exec": 8.6,
           "ejecutivos_detalle": [
             {
               "nombre": "Santiago Cuellar",
@@ -85,7 +85,7 @@
               "tickets_mensual": 112.17,
               "reuniones_mensual": 0,
               "total_clientes": 99.4,
-              "usuarios_total": 45.0
+              "usuarios_total": 43.0
             },
             {
               "nombre": "Roberto Molina",
@@ -159,8 +159,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 85.0,
           "total_clientes": 170,
-          "usuarios_total": 26857.0,
-          "usuarios_exec": 13428.5,
+          "usuarios_total": 26933.0,
+          "usuarios_exec": 13466.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
@@ -168,7 +168,7 @@
               "tickets_mensual": 44.46,
               "reuniones_mensual": 0,
               "total_clientes": 110.0,
-              "usuarios_total": 8317.5
+              "usuarios_total": 8270.0
             },
             {
               "nombre": "Magda Sernaque",
@@ -176,7 +176,7 @@
               "tickets_mensual": 11.0,
               "reuniones_mensual": 0,
               "total_clientes": 39.0,
-              "usuarios_total": 3795.5
+              "usuarios_total": 3830.0
             }
           ]
         }
@@ -201,8 +201,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 32.0,
           "total_clientes": 32,
-          "usuarios_total": 885.0,
-          "usuarios_exec": 885.0,
+          "usuarios_total": 890.0,
+          "usuarios_exec": 890.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Darling Allendes",
@@ -210,7 +210,7 @@
               "tickets_mensual": 10.31,
               "reuniones_mensual": 0,
               "total_clientes": 30.0,
-              "usuarios_total": 822.0
+              "usuarios_total": 827.0
             }
           ]
         },
@@ -351,8 +351,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 78.5,
           "total_clientes": 157,
-          "usuarios_total": 14985.0,
-          "usuarios_exec": 7492.5,
+          "usuarios_total": 15637.0,
+          "usuarios_exec": 7818.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Colombina Trujillo",
@@ -360,7 +360,7 @@
               "tickets_mensual": 44.46,
               "reuniones_mensual": 0,
               "total_clientes": 93.5,
-              "usuarios_total": 11908.5
+              "usuarios_total": 12297.0
             },
             {
               "nombre": "Giovanny Olvera",
@@ -368,7 +368,7 @@
               "tickets_mensual": 21.69,
               "reuniones_mensual": 0,
               "total_clientes": 64.5,
-              "usuarios_total": 3076.5
+              "usuarios_total": 3340.0
             }
           ]
         },
@@ -382,8 +382,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 40.0,
           "total_clientes": 40,
-          "usuarios_total": 8242.0,
-          "usuarios_exec": 8242.0,
+          "usuarios_total": 8227.0,
+          "usuarios_exec": 8227.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Joao Guerra",
@@ -410,8 +410,8 @@
     "tickets_sin_asignar": 1499,
     "tickets_redistribuidos": 1334,
     "tickets_excluidos": 165,
-    "usuarios_sin_asignar": 197,
-    "usuarios_redistribuidos": 178,
+    "usuarios_sin_asignar": 207,
+    "usuarios_redistribuidos": 188,
     "usuarios_excluidos": 19
   }
 }
