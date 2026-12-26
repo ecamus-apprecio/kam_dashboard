@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:59:43.855481+00:00",
+  "generated_at": "2026-12-26T09:36:35.226711+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -21,8 +21,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 113.4,
           "total_clientes": 567,
-          "usuarios_total": 191102.0,
-          "usuarios_exec": 38220.4,
+          "usuarios_total": 191105.0,
+          "usuarios_exec": 38221.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Lorenzo Jamasmie",
@@ -30,7 +30,7 @@
               "tickets_mensual": 152.11,
               "reuniones_mensual": 0,
               "total_clientes": 111.0,
-              "usuarios_total": 40255.8
+              "usuarios_total": 40259.8
             },
             {
               "nombre": "Camilo Figueroa",
@@ -38,7 +38,7 @@
               "tickets_mensual": 115.57,
               "reuniones_mensual": 0,
               "total_clientes": 94.0,
-              "usuarios_total": 17662.8
+              "usuarios_total": 17661.8
             },
             {
               "nombre": "Benjamin Castro",
@@ -159,8 +159,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 86.5,
           "total_clientes": 173,
-          "usuarios_total": 26884.0,
-          "usuarios_exec": 13442.0,
+          "usuarios_total": 26888.0,
+          "usuarios_exec": 13444.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
@@ -168,7 +168,7 @@
               "tickets_mensual": 44.58,
               "reuniones_mensual": 0,
               "total_clientes": 112.5,
-              "usuarios_total": 8286.5
+              "usuarios_total": 8285.5
             },
             {
               "nombre": "Magda Sernaque",
