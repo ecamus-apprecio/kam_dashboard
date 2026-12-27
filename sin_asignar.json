@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:35:03.765677+00:00",
+  "generated_at": "2026-12-27T05:06:35.423502+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -9,7 +9,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 68
+      "count": 59
     },
     {
       "empresa_id": "114",
@@ -1452,16 +1452,6 @@
       "count": 3
     },
     {
-      "empresa_id": "106",
-      "nombre_empresa": "DOTS SAS",
-      "rut": "9008443137",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 3
-    },
-    {
       "empresa_id": "117",
       "nombre_empresa": "Seguros Kcer",
       "rut": "691716333001",
@@ -2145,6 +2135,16 @@
       "empresa_id": "71",
       "nombre_empresa": "EVALUAR",
       "rut": "1792213495001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "count": 2
+    },
+    {
+      "empresa_id": "106",
+      "nombre_empresa": "DOTS SAS",
+      "rut": "9008443137",
       "pais": "Ecuador",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
@@ -4701,7 +4701,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 50.0
+      "usuarios_incentivados": 51.0
     },
     {
       "empresa_id": "746",
@@ -5784,16 +5784,6 @@
       "usuarios_incentivados": 4.0
     },
     {
-      "empresa_id": "106",
-      "nombre_empresa": "DOTS SAS",
-      "rut": "9008443137",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 4.0
-    },
-    {
       "empresa_id": "229",
       "nombre_empresa": "Atlas Desarrollos",
       "rut": "EGH03012742A",
@@ -6291,6 +6281,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "106",
+      "nombre_empresa": "DOTS SAS",
+      "rut": "9008443137",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
       "usuarios_incentivados": 1.0
     },
     {
