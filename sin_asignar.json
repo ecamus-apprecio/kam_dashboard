@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:01:20.533406+00:00",
+  "generated_at": "2026-12-28T22:12:13.272098+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -79,7 +79,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 16
+      "count": 17
     },
     {
       "empresa_id": "895",
@@ -692,6 +692,16 @@
       "count": 5
     },
     {
+      "empresa_id": "2044",
+      "nombre_empresa": "Sbpay",
+      "rut": "96623540-3",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
       "empresa_id": "1124",
       "nombre_empresa": "NUAM - PUERTO X PERU S.A.C",
       "rut": "20604702811",
@@ -805,16 +815,6 @@
       "empresa_id": "2030",
       "nombre_empresa": "PACIFIC NUTRITION",
       "rut": "76290153-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
-      "empresa_id": "2044",
-      "nombre_empresa": "Sbpay",
-      "rut": "96623540-3",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1224,7 +1224,7 @@
     {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
+      "rut": "20.548.977.585",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1365,6 +1365,16 @@
       "empresa_id": "1692",
       "nombre_empresa": "TABI TECH INC",
       "rut": "992375091",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
+      "empresa_id": "1717",
+      "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
+      "rut": "9017296348",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2012,16 +2022,6 @@
       "count": 2
     },
     {
-      "empresa_id": "1717",
-      "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
-      "rut": "9017296348",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
       "empresa_id": "1209",
       "nombre_empresa": "REG. SERVICES GROUP SAS",
       "rut": "9004941342",
@@ -2128,6 +2128,16 @@
       "pais": "Ecuador",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
+      "redistribuido_a": null,
+      "count": 2
+    },
+    {
+      "empresa_id": "98",
+      "nombre_empresa": "Bonda Peru",
+      "rut": "20609428253",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 2
     },
@@ -3948,16 +3958,6 @@
       "pais": "Ecuador",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "mgutierrez@dcanje.com",
-      "redistribuido_a": null,
-      "count": 1
-    },
-    {
-      "empresa_id": "98",
-      "nombre_empresa": "Bonda Peru",
-      "rut": "20609428253",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 1
     },
