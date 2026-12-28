@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:48:09.254595+00:00",
+  "generated_at": "2026-12-28T11:01:20.533406+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -4321,7 +4321,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1038.0
+      "usuarios_incentivados": 988.0
     },
     {
       "empresa_id": "1802",
