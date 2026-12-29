@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:12:13.272098+00:00",
+  "generated_at": "2026-12-29T06:39:08.808924+00:00",
   "month_labels": [],
   "country_order": [
     "Chile",
@@ -21,8 +21,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 113.6,
           "total_clientes": 568,
-          "usuarios_total": 190961.0,
-          "usuarios_exec": 38192.2,
+          "usuarios_total": 191271.0,
+          "usuarios_exec": 38254.2,
           "ejecutivos_detalle": [
             {
               "nombre": "Lorenzo Jamasmie",
@@ -30,7 +30,7 @@
               "tickets_mensual": 152.12,
               "reuniones_mensual": 0,
               "total_clientes": 111.0,
-              "usuarios_total": 40244.0
+              "usuarios_total": 40271.6
             },
             {
               "nombre": "Camilo Figueroa",
@@ -38,7 +38,7 @@
               "tickets_mensual": 115.58,
               "reuniones_mensual": 0,
               "total_clientes": 94.0,
-              "usuarios_total": 17653.0
+              "usuarios_total": 17673.6
             },
             {
               "nombre": "Benjamin Castro",
@@ -46,7 +46,7 @@
               "tickets_mensual": 111.2,
               "reuniones_mensual": 0,
               "total_clientes": 101.0,
-              "usuarios_total": 57536.0
+              "usuarios_total": 57616.6
             },
             {
               "nombre": "Benjamin Gonzalez",
@@ -54,7 +54,7 @@
               "tickets_mensual": 90.35,
               "reuniones_mensual": 0,
               "total_clientes": 110.0,
-              "usuarios_total": 66458.0
+              "usuarios_total": 66508.6
             },
             {
               "nombre": "Johanna Calzada",
@@ -62,15 +62,15 @@
               "tickets_mensual": 68.97,
               "reuniones_mensual": 0,
               "total_clientes": 155.0,
-              "usuarios_total": 9070.0
+              "usuarios_total": 9200.6
             }
           ]
         },
         "Colombia": {
           "flag": "🇨🇴",
           "ejecutivos": 5,
-          "tickets_mensual": 379.0,
-          "tickets_exec": 75.8,
+          "tickets_mensual": 379.08,
+          "tickets_exec": 75.82,
           "reuniones_monthly": [],
           "reuniones_mensual": 0,
           "reuniones_exec": 0.0,
@@ -82,7 +82,7 @@
             {
               "nombre": "Santiago Cuellar",
               "correo": "scuellar@apprecio.com",
-              "tickets_mensual": 112.29,
+              "tickets_mensual": 112.31,
               "reuniones_mensual": 0,
               "total_clientes": 99.4,
               "usuarios_total": 43.0
@@ -90,7 +90,7 @@
             {
               "nombre": "Roberto Molina",
               "correo": "rmolina@apprecio.com",
-              "tickets_mensual": 94.75,
+              "tickets_mensual": 94.77,
               "reuniones_mensual": 0,
               "total_clientes": 98.4,
               "usuarios_total": 0.0
@@ -98,7 +98,7 @@
             {
               "nombre": "Sharon Hernandez",
               "correo": "shernandez@apprecio.com",
-              "tickets_mensual": 90.45,
+              "tickets_mensual": 90.46,
               "reuniones_mensual": 0,
               "total_clientes": 81.4,
               "usuarios_total": 0.0
@@ -106,7 +106,7 @@
             {
               "nombre": "Andersson Leon",
               "correo": "aleon@apprecio.com",
-              "tickets_mensual": 42.29,
+              "tickets_mensual": 42.31,
               "reuniones_mensual": 0,
               "total_clientes": 97.4,
               "usuarios_total": 0.0
@@ -114,7 +114,7 @@
             {
               "nombre": "Felipe Ospina",
               "correo": "fospina@apprecio.com",
-              "tickets_mensual": 39.22,
+              "tickets_mensual": 39.23,
               "reuniones_mensual": 0,
               "total_clientes": 88.4,
               "usuarios_total": 0.0
@@ -159,8 +159,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 86.5,
           "total_clientes": 173,
-          "usuarios_total": 26686.0,
-          "usuarios_exec": 13343.0,
+          "usuarios_total": 26699.0,
+          "usuarios_exec": 13349.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Diana Duran",
@@ -168,7 +168,7 @@
               "tickets_mensual": 44.08,
               "reuniones_mensual": 0,
               "total_clientes": 112.5,
-              "usuarios_total": 8253.5
+              "usuarios_total": 8258.5
             },
             {
               "nombre": "Magda Sernaque",
@@ -176,7 +176,7 @@
               "tickets_mensual": 10.62,
               "reuniones_mensual": 0,
               "total_clientes": 39.5,
-              "usuarios_total": 3789.5
+              "usuarios_total": 3790.5
             }
           ]
         }
@@ -201,8 +201,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 32.0,
           "total_clientes": 32,
-          "usuarios_total": 890.0,
-          "usuarios_exec": 890.0,
+          "usuarios_total": 898.0,
+          "usuarios_exec": 898.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Darling Allendes",
@@ -210,7 +210,7 @@
               "tickets_mensual": 10.46,
               "reuniones_mensual": 0,
               "total_clientes": 30.0,
-              "usuarios_total": 827.0
+              "usuarios_total": 835.0
             }
           ]
         },
@@ -351,8 +351,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 79.0,
           "total_clientes": 158,
-          "usuarios_total": 15420.0,
-          "usuarios_exec": 7710.0,
+          "usuarios_total": 15441.0,
+          "usuarios_exec": 7720.5,
           "ejecutivos_detalle": [
             {
               "nombre": "Colombina Trujillo",
@@ -360,7 +360,7 @@
               "tickets_mensual": 44.65,
               "reuniones_mensual": 0,
               "total_clientes": 94.0,
-              "usuarios_total": 12074.0
+              "usuarios_total": 12077.0
             },
             {
               "nombre": "Giovanny Olvera",
@@ -368,7 +368,7 @@
               "tickets_mensual": 21.88,
               "reuniones_mensual": 0,
               "total_clientes": 65.0,
-              "usuarios_total": 3346.0
+              "usuarios_total": 3364.0
             }
           ]
         },
@@ -382,8 +382,8 @@
           "reuniones_exec": 0.0,
           "clientes_exec": 40.0,
           "total_clientes": 40,
-          "usuarios_total": 8214.0,
-          "usuarios_exec": 8214.0,
+          "usuarios_total": 8211.0,
+          "usuarios_exec": 8211.0,
           "ejecutivos_detalle": [
             {
               "nombre": "Joao Guerra",
@@ -407,11 +407,11 @@
   },
   "meta": {
     "reuniones_sin_match": 1,
-    "tickets_sin_asignar": 1500,
-    "tickets_redistribuidos": 1335,
-    "tickets_excluidos": 165,
-    "usuarios_sin_asignar": 212,
-    "usuarios_redistribuidos": 194,
+    "tickets_sin_asignar": 1503,
+    "tickets_redistribuidos": 1336,
+    "tickets_excluidos": 167,
+    "usuarios_sin_asignar": 213,
+    "usuarios_redistribuidos": 195,
     "usuarios_excluidos": 18
   }
 }

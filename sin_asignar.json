@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:12:13.272098+00:00",
+  "generated_at": "2026-12-29T06:39:08.808924+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -79,7 +79,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "count": 17
+      "count": 19
     },
     {
       "empresa_id": "895",
@@ -512,6 +512,16 @@
       "count": 7
     },
     {
+      "empresa_id": "1679",
+      "nombre_empresa": "PERPLEX GROUP COLOMBIA S.A.S",
+      "rut": "9013903829",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 7
+    },
+    {
       "empresa_id": "235",
       "nombre_empresa": "H+Patrimonial",
       "rut": "HSE080218RK5",
@@ -625,16 +635,6 @@
       "empresa_id": "1528",
       "nombre_empresa": "FONDO DE EMPLEADOS DE RECAMIER",
       "rut": "8001679271",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 6
-    },
-    {
-      "empresa_id": "1679",
-      "nombre_empresa": "PERPLEX GROUP COLOMBIA S.A.S",
-      "rut": "9013903829",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -4281,7 +4281,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2731.0
+      "usuarios_incentivados": 2736.0
     },
     {
       "empresa_id": "343",
@@ -4414,6 +4414,16 @@
       "usuarios_incentivados": 266.0
     },
     {
+      "empresa_id": "1035",
+      "nombre_empresa": "Polar",
+      "rut": "76333370-1",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 257.0
+    },
+    {
       "empresa_id": "2021",
       "nombre_empresa": "NUAM",
       "rut": "77726203-3",
@@ -4422,16 +4432,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 257.0
-    },
-    {
-      "empresa_id": "1035",
-      "nombre_empresa": "Polar",
-      "rut": "76333370-1",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 254.0
     },
     {
       "empresa_id": "1124",
@@ -4534,22 +4534,22 @@
       "usuarios_incentivados": 127.0
     },
     {
-      "empresa_id": "861",
-      "nombre_empresa": "Habla Latam",
-      "rut": "20610759069",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 121.0
-    },
-    {
       "empresa_id": "1112",
       "nombre_empresa": "Q.P.R. SAC",
       "rut": "20524045843",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 122.0
+    },
+    {
+      "empresa_id": "861",
+      "nombre_empresa": "Habla Latam",
+      "rut": "20610759069",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 121.0
     },
@@ -4784,6 +4784,16 @@
       "usuarios_incentivados": 42.0
     },
     {
+      "empresa_id": "1113",
+      "nombre_empresa": "CONSORCIO AIRBUS S.A.C.",
+      "rut": "20614562871",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 41.0
+    },
+    {
       "empresa_id": "1115",
       "nombre_empresa": "UNO CARGO SAC",
       "rut": "20600434021",
@@ -4810,16 +4820,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 40.0
-    },
-    {
-      "empresa_id": "1113",
-      "nombre_empresa": "CONSORCIO AIRBUS S.A.C.",
-      "rut": "20614562871",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 40.0
     },
@@ -5114,22 +5114,22 @@
       "usuarios_incentivados": 19.0
     },
     {
-      "empresa_id": "235",
-      "nombre_empresa": "H+Patrimonial",
-      "rut": "HSE080218RK5",
-      "pais": "México",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jtejada@dcanje.com",
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 18.0
-    },
-    {
       "empresa_id": "269",
       "nombre_empresa": "REVZEN GROUP",
       "rut": "RGR1604274X2",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 19.0
+    },
+    {
+      "empresa_id": "235",
+      "nombre_empresa": "H+Patrimonial",
+      "rut": "HSE080218RK5",
+      "pais": "México",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 18.0
     },
@@ -5897,6 +5897,16 @@
       "empresa_id": "270",
       "nombre_empresa": "XTRA",
       "rut": "XCN6707142Q7",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 3.0
+    },
+    {
+      "empresa_id": "293",
+      "nombre_empresa": "REPRSENTACIONES LABIN MEXICO, S.A. DE C.V.",
+      "rut": "RLM930604PL6",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
