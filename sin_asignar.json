@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:44:14.793904+00:00",
+  "generated_at": "2026-12-30T13:55:17.861321+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -1172,6 +1172,16 @@
       "count": 3
     },
     {
+      "empresa_id": "2089",
+      "nombre_empresa": "IA Diez SpA",
+      "rut": "78439099-3",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
       "empresa_id": "788",
       "nombre_empresa": "SALESLAND CHILE",
       "rut": "555555555",
@@ -1602,6 +1612,16 @@
       "count": 2
     },
     {
+      "empresa_id": "1176",
+      "nombre_empresa": "CLM SOFTWARE",
+      "rut": "77.542.467-2",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 2
+    },
+    {
       "empresa_id": "2018",
       "nombre_empresa": "Fika Express Rancagua",
       "rut": "78228769-9",
@@ -1715,16 +1735,6 @@
       "empresa_id": "2083",
       "nombre_empresa": "Agrícola san Pablo de vilcun spa",
       "rut": "78541620-1",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "2089",
-      "nombre_empresa": "IA Diez SpA",
-      "rut": "78439099-3",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2348,16 +2358,6 @@
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "1176",
-      "nombre_empresa": "CLM SOFTWARE",
-      "rut": "77.542.467-2",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 1
     },
