@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:55:17.861321+00:00",
+  "generated_at": "2026-12-30T23:28:07.917372+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -32,6 +32,16 @@
       "count": 50
     },
     {
+      "empresa_id": "505",
+      "nombre_empresa": "TresMontes lucchetti",
+      "rut": "995505800",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 36
+    },
+    {
       "empresa_id": "89",
       "nombre_empresa": "CALBAQ S.A.",
       "rut": "990135630001",
@@ -40,16 +50,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "count": 35
-    },
-    {
-      "empresa_id": "505",
-      "nombre_empresa": "TresMontes lucchetti",
-      "rut": "995505800",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 34
     },
     {
       "empresa_id": "686",
@@ -482,6 +482,16 @@
       "count": 7
     },
     {
+      "empresa_id": "2029",
+      "nombre_empresa": "DUMMY",
+      "rut": "76932696-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 7
+    },
+    {
       "empresa_id": "1603",
       "nombre_empresa": "IMPORMEDICAL EQUIPOS Y SUMINISTROS MEDICOS S A",
       "rut": "9002610899",
@@ -532,6 +542,16 @@
       "count": 7
     },
     {
+      "empresa_id": "279",
+      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
+      "rut": "EME880309SK5",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 7
+    },
+    {
       "empresa_id": "235",
       "nombre_empresa": "H+Patrimonial",
       "rut": "HSE080218RK5",
@@ -578,16 +598,6 @@
       "pais": "Chile",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 6
-    },
-    {
-      "empresa_id": "2029",
-      "nombre_empresa": "DUMMY",
-      "rut": "76932696-0",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "count": 6
     },
@@ -698,6 +708,16 @@
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
+      "empresa_id": "45",
+      "nombre_empresa": "ALADIAH",
+      "rut": "20605043471",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 5
     },
@@ -892,16 +912,6 @@
       "count": 4
     },
     {
-      "empresa_id": "45",
-      "nombre_empresa": "ALADIAH",
-      "rut": "20605043471",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
       "empresa_id": "1118",
       "nombre_empresa": "TV GLOBAL ENTERPRISE LTD S.A.C.",
       "rut": "20604357625",
@@ -1062,16 +1072,6 @@
       "count": 4
     },
     {
-      "empresa_id": "279",
-      "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
-      "rut": "EME880309SK5",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "count": 4
-    },
-    {
       "empresa_id": "270",
       "nombre_empresa": "XTRA",
       "rut": "XCN6707142Q7",
@@ -1145,6 +1145,16 @@
       "empresa_id": "2017",
       "nombre_empresa": "Loopon",
       "rut": "78095526-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 3
+    },
+    {
+      "empresa_id": "2039",
+      "nombre_empresa": "Sinovac Chile",
+      "rut": "77447449-8",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1655,16 +1665,6 @@
       "empresa_id": "2031",
       "nombre_empresa": "SINDICATO DE ESTABLECIMIENTO DE TRABAJADORES PROFE",
       "rut": "65237789-0",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
-      "empresa_id": "2039",
-      "nombre_empresa": "Sinovac Chile",
-      "rut": "77447449-8",
       "pais": "Chile",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
