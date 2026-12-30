@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:18:11.277634+00:00",
+  "generated_at": "2026-12-30T05:44:14.793904+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -2732,16 +2732,6 @@
       "count": 1
     },
     {
-      "empresa_id": "841",
-      "nombre_empresa": "Digital itouch",
-      "rut": "20606282851",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "850",
       "nombre_empresa": "RENZO COSTA SAC",
       "rut": "20138998780",
@@ -4361,7 +4351,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 920.0
+      "usuarios_incentivados": 908.0
     },
     {
       "empresa_id": "234",
@@ -4481,7 +4471,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 433.0
+      "usuarios_incentivados": 442.0
     },
     {
       "empresa_id": "1209",
@@ -4521,7 +4511,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 336.0
+      "usuarios_incentivados": 324.0
     },
     {
       "empresa_id": "1846",
@@ -4531,7 +4521,17 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 321.0
+      "usuarios_incentivados": 320.0
+    },
+    {
+      "empresa_id": "114",
+      "nombre_empresa": "CONGRUPO",
+      "rut": "800146643",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 311.0
     },
     {
       "empresa_id": "1651",
@@ -4544,16 +4544,6 @@
       "usuarios_incentivados": 309.0
     },
     {
-      "empresa_id": "114",
-      "nombre_empresa": "CONGRUPO",
-      "rut": "800146643",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 308.0
-    },
-    {
       "empresa_id": "821",
       "nombre_empresa": "FRACTALIA IT SYSTEMS PERU",
       "rut": "20614426692",
@@ -4561,7 +4551,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 266.0
+      "usuarios_incentivados": 269.0
     },
     {
       "empresa_id": "598",
@@ -4774,6 +4764,16 @@
       "usuarios_incentivados": 127.0
     },
     {
+      "empresa_id": "861",
+      "nombre_empresa": "Habla Latam",
+      "rut": "20610759069",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 124.0
+    },
+    {
       "empresa_id": "1725",
       "nombre_empresa": "UNIDAD MEDICO QUIRURGICA DE ORL S.A.S.",
       "rut": "8605093230",
@@ -4792,16 +4792,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 122.0
-    },
-    {
-      "empresa_id": "861",
-      "nombre_empresa": "Habla Latam",
-      "rut": "20610759069",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 121.0
     },
     {
       "empresa_id": "79",
@@ -4834,6 +4824,16 @@
       "usuarios_incentivados": 112.0
     },
     {
+      "empresa_id": "894",
+      "nombre_empresa": "CODELPA PERU S.A.C.",
+      "rut": "20548977585",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 109.0
+    },
+    {
       "empresa_id": "1603",
       "nombre_empresa": "IMPORMEDICAL EQUIPOS Y SUMINISTROS MEDICOS S A",
       "rut": "9002610899",
@@ -4852,16 +4852,6 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 96.0
-    },
-    {
-      "empresa_id": "894",
-      "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 94.0
     },
     {
       "empresa_id": "1759",
@@ -4891,7 +4881,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 88.0
+      "usuarios_incentivados": 90.0
     },
     {
       "empresa_id": "89",
@@ -4912,16 +4902,6 @@
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 86.0
-    },
-    {
-      "empresa_id": "754",
-      "nombre_empresa": "FORD - FUERZA",
-      "rut": "20555903546",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 77.0
     },
     {
       "empresa_id": "1758",
@@ -4962,6 +4942,16 @@
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 69.0
+    },
+    {
+      "empresa_id": "754",
+      "nombre_empresa": "FORD - FUERZA",
+      "rut": "20555903546",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 67.0
     },
     {
       "empresa_id": "2054",
@@ -5264,16 +5254,6 @@
       "usuarios_incentivados": 41.0
     },
     {
-      "empresa_id": "290",
-      "nombre_empresa": "INMOBILIARIA POPS MEXICO",
-      "rut": "IPM200123M64",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 41.0
-    },
-    {
       "empresa_id": "1943",
       "nombre_empresa": "NILO ARROYO",
       "rut": "76345095-3",
@@ -5281,6 +5261,16 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
+      "usuarios_incentivados": 40.0
+    },
+    {
+      "empresa_id": "290",
+      "nombre_empresa": "INMOBILIARIA POPS MEXICO",
+      "rut": "IPM200123M64",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 40.0
     },
     {
@@ -5714,13 +5704,13 @@
       "usuarios_incentivados": 21.0
     },
     {
-      "empresa_id": "247",
-      "nombre_empresa": "SPOT2",
-      "rut": "STD2303026L2",
-      "pais": "México",
+      "empresa_id": "1717",
+      "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
+      "rut": "9017296348",
+      "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
+      "redistribuido_a": "KAM",
       "usuarios_incentivados": 21.0
     },
     {
@@ -5791,6 +5781,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
+      "usuarios_incentivados": 20.0
+    },
+    {
+      "empresa_id": "247",
+      "nombre_empresa": "SPOT2",
+      "rut": "STD2303026L2",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 20.0
     },
     {
@@ -5874,6 +5874,16 @@
       "usuarios_incentivados": 19.0
     },
     {
+      "empresa_id": "2063",
+      "nombre_empresa": "HASARD Y POLLACK SPA",
+      "rut": "77266614-4",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 18.0
+    },
+    {
       "empresa_id": "1727",
       "nombre_empresa": "RED DESIGN SYSTEMS SOCIEDAD POR ACCIONES SIMPLIFIC",
       "rut": "9001332826",
@@ -5892,16 +5902,6 @@
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 18.0
-    },
-    {
-      "empresa_id": "2063",
-      "nombre_empresa": "HASARD Y POLLACK SPA",
-      "rut": "77266614-4",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 17.0
     },
     {
       "empresa_id": "850",
@@ -6434,16 +6434,6 @@
       "usuarios_incentivados": 9.0
     },
     {
-      "empresa_id": "1717",
-      "nombre_empresa": "INFRAESTRUCTURA ESTRATEGICA S.A.S. E.S.P.",
-      "rut": "9017296348",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
-    },
-    {
       "empresa_id": "1779",
       "nombre_empresa": "CORPORACION UNIVERSIDAD DE LA COSTA",
       "rut": "8901045309",
@@ -6584,16 +6574,6 @@
       "usuarios_incentivados": 7.0
     },
     {
-      "empresa_id": "841",
-      "nombre_empresa": "Digital itouch",
-      "rut": "20606282851",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
-    },
-    {
       "empresa_id": "1133",
       "nombre_empresa": "MAYORISTA DE COMBUSTIBLES PERÚ S.A.C.",
       "rut": "20612724602",
@@ -6707,6 +6687,16 @@
       "empresa_id": "1046",
       "nombre_empresa": "CORPORACION TRAMAT S.A.C.",
       "rut": "20609298589",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1128",
+      "nombre_empresa": "ROANDECON SAC",
+      "rut": "20610625062",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -6880,16 +6870,6 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "801",
-      "nombre_empresa": "DAYVO SISTEMAS COLOMBIA SAS",
-      "rut": "9011939174",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 5.0
     },
@@ -7174,16 +7154,6 @@
       "usuarios_incentivados": 3.0
     },
     {
-      "empresa_id": "1128",
-      "nombre_empresa": "ROANDECON SAC",
-      "rut": "20610625062",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
       "empresa_id": "1131",
       "nombre_empresa": "BRAVOSOFT S.A.C",
       "rut": "20616173759",
@@ -7284,6 +7254,16 @@
       "usuarios_incentivados": 2.0
     },
     {
+      "empresa_id": "2056",
+      "nombre_empresa": "GEOCOM S.A",
+      "rut": "99999999-9",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 2.0
+    },
+    {
       "empresa_id": "2060",
       "nombre_empresa": "Inversiones 2masociados spa",
       "rut": "77394665-5",
@@ -7350,6 +7330,16 @@
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 2.0
+    },
+    {
+      "empresa_id": "841",
+      "nombre_empresa": "Digital itouch",
+      "rut": "20606282851",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 2.0
     },
@@ -7760,6 +7750,16 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 1.0
+    },
+    {
+      "empresa_id": "801",
+      "nombre_empresa": "DAYVO SISTEMAS COLOMBIA SAS",
+      "rut": "9011939174",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 1.0
     },
