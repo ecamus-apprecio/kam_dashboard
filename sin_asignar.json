@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:09:45.158223+00:00",
+  "generated_at": "2026-12-31T21:16:08.622272+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -542,6 +542,16 @@
       "count": 7
     },
     {
+      "empresa_id": "285",
+      "nombre_empresa": "CONSOLIDACION LOGISTICA E INMOBILIARIA S.A. de C.V",
+      "rut": "CLI980629266",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 7
+    },
+    {
       "empresa_id": "279",
       "nombre_empresa": "Estafeta Mexicana S.A. de C.V.",
       "rut": "EME880309SK5",
@@ -752,6 +762,16 @@
       "count": 5
     },
     {
+      "empresa_id": "533",
+      "nombre_empresa": "Fidetech",
+      "rut": "9015865580",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 5
+    },
+    {
       "empresa_id": "1682",
       "nombre_empresa": "LUKITAS S.A.S",
       "rut": "9017000351",
@@ -938,16 +958,6 @@
       "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 4
-    },
-    {
-      "empresa_id": "533",
-      "nombre_empresa": "Fidetech",
-      "rut": "9015865580",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 4
     },
@@ -1244,7 +1254,7 @@
     {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20548977585",
+      "rut": "20.548.977.585",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -1498,16 +1508,6 @@
       "pais": "México",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "Full Cycle",
-      "count": 3
-    },
-    {
-      "empresa_id": "285",
-      "nombre_empresa": "CONSOLIDACION LOGISTICA E INMOBILIARIA S.A. de C.V",
-      "rut": "CLI980629266",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
       "count": 3
     },
@@ -3132,6 +3132,16 @@
       "count": 1
     },
     {
+      "empresa_id": "994",
+      "nombre_empresa": "FAST PROVIDER PERU S.A.C.",
+      "rut": "20605615318",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "666",
       "nombre_empresa": "Cy Send",
       "rut": "555555555",
@@ -4032,6 +4042,16 @@
       "count": 1
     },
     {
+      "empresa_id": "286",
+      "nombre_empresa": "ESTAFETA CARGA AEREA",
+      "rut": "ECA000211V97",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
+    },
+    {
       "empresa_id": "223",
       "nombre_empresa": "SAG-MEXICO",
       "rut": "SAG710510RL2",
@@ -4255,6 +4275,16 @@
       "empresa_id": "293",
       "nombre_empresa": "REPRSENTACIONES LABIN MEXICO, S.A. DE C.V.",
       "rut": "RLM930604PL6",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "count": 1
+    },
+    {
+      "empresa_id": "301",
+      "nombre_empresa": "HYUNDAI ELECTRONICS",
+      "rut": "HLA180724SF2",
       "pais": "México",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
