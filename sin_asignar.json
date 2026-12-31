@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:28:07.917372+00:00",
+  "generated_at": "2026-12-31T05:46:06.066636+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -19,7 +19,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "count": 56
+      "count": 54
     },
     {
       "empresa_id": "1802",
@@ -1802,16 +1802,6 @@
       "count": 2
     },
     {
-      "empresa_id": "842",
-      "nombre_empresa": "BUK CHILE",
-      "rut": "20606476338",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 2
-    },
-    {
       "empresa_id": "843",
       "nombre_empresa": "Talana",
       "rut": "2060764059",
@@ -3052,6 +3042,16 @@
       "count": 1
     },
     {
+      "empresa_id": "842",
+      "nombre_empresa": "BUK CHILE",
+      "rut": "20606476338",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "count": 1
+    },
+    {
       "empresa_id": "1062",
       "nombre_empresa": "EXPERTIA S.A.C.",
       "rut": "20507859985",
@@ -3178,16 +3178,6 @@
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
-      "empresa_id": "1203",
-      "nombre_empresa": "BUK CHILE",
-      "rut": "901380344",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "count": 1
     },
@@ -4271,7 +4261,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2736.0
+      "usuarios_incentivados": 2739.0
     },
     {
       "empresa_id": "3",
@@ -4281,7 +4271,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 2001.0
+      "usuarios_incentivados": 2000.0
     },
     {
       "empresa_id": "343",
@@ -4301,7 +4291,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1712.0
+      "usuarios_incentivados": 1713.0
     },
     {
       "empresa_id": "1",
@@ -4351,7 +4341,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 908.0
+      "usuarios_incentivados": 907.0
     },
     {
       "empresa_id": "234",
@@ -4414,6 +4404,16 @@
       "usuarios_incentivados": 499.0
     },
     {
+      "empresa_id": "1845",
+      "nombre_empresa": "VEOLIA SERVICIOS INDUSTRIALES COLOMBIA S.A.S. E.S.",
+      "rut": "8050015385",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 471.0
+    },
+    {
       "empresa_id": "60",
       "nombre_empresa": "MEGONETWORKS",
       "rut": "1793065457001",
@@ -4422,16 +4422,6 @@
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
       "usuarios_incentivados": 471.0
-    },
-    {
-      "empresa_id": "1845",
-      "nombre_empresa": "VEOLIA SERVICIOS INDUSTRIALES COLOMBIA S.A.S. E.S.",
-      "rut": "8050015385",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 467.0
     },
     {
       "empresa_id": "1638",
@@ -4504,16 +4494,6 @@
       "usuarios_incentivados": 340.0
     },
     {
-      "empresa_id": "686",
-      "nombre_empresa": "Versilia",
-      "rut": "20609117339",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 324.0
-    },
-    {
       "empresa_id": "1846",
       "nombre_empresa": "VIVO TECH",
       "rut": "55555555-5",
@@ -4522,6 +4502,16 @@
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 320.0
+    },
+    {
+      "empresa_id": "686",
+      "nombre_empresa": "Versilia",
+      "rut": "20609117339",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 319.0
     },
     {
       "empresa_id": "114",
@@ -4691,7 +4681,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 183.0
+      "usuarios_incentivados": 191.0
     },
     {
       "empresa_id": "1679",
@@ -4701,7 +4691,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 181.0
+      "usuarios_incentivados": 183.0
     },
     {
       "empresa_id": "2092",
@@ -5254,16 +5244,6 @@
       "usuarios_incentivados": 41.0
     },
     {
-      "empresa_id": "1943",
-      "nombre_empresa": "NILO ARROYO",
-      "rut": "76345095-3",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 40.0
-    },
-    {
       "empresa_id": "290",
       "nombre_empresa": "INMOBILIARIA POPS MEXICO",
       "rut": "IPM200123M64",
@@ -5271,6 +5251,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 41.0
+    },
+    {
+      "empresa_id": "1943",
+      "nombre_empresa": "NILO ARROYO",
+      "rut": "76345095-3",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
       "usuarios_incentivados": 40.0
     },
     {
@@ -5714,6 +5704,16 @@
       "usuarios_incentivados": 21.0
     },
     {
+      "empresa_id": "247",
+      "nombre_empresa": "SPOT2",
+      "rut": "STD2303026L2",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 21.0
+    },
+    {
       "empresa_id": "2043",
       "nombre_empresa": "CONSTRUCTORA VALKO",
       "rut": "83145600-0",
@@ -5781,16 +5781,6 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
-    },
-    {
-      "empresa_id": "247",
-      "nombre_empresa": "SPOT2",
-      "rut": "STD2303026L2",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
       "usuarios_incentivados": 20.0
     },
     {
@@ -6184,6 +6174,16 @@
       "usuarios_incentivados": 12.0
     },
     {
+      "empresa_id": "2029",
+      "nombre_empresa": "DUMMY",
+      "rut": "76932696-0",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 12.0
+    },
+    {
       "empresa_id": "2034",
       "nombre_empresa": "Central Fibra",
       "rut": "78077264-6",
@@ -6254,12 +6254,12 @@
       "usuarios_incentivados": 11.0
     },
     {
-      "empresa_id": "2029",
-      "nombre_empresa": "DUMMY",
-      "rut": "76932696-0",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
+      "empresa_id": "45",
+      "nombre_empresa": "ALADIAH",
+      "rut": "20605043471",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 11.0
     },
@@ -6324,16 +6324,6 @@
       "usuarios_incentivados": 10.0
     },
     {
-      "empresa_id": "842",
-      "nombre_empresa": "BUK CHILE",
-      "rut": "20606476338",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
-    },
-    {
       "empresa_id": "866",
       "nombre_empresa": "Inticash.",
       "rut": "20603568223",
@@ -6354,22 +6344,22 @@
       "usuarios_incentivados": 10.0
     },
     {
+      "empresa_id": "842",
+      "nombre_empresa": "BUK CHILE",
+      "rut": "20606476338",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
       "empresa_id": "1660",
       "nombre_empresa": "UNIVERSIDAD CES",
       "rut": "8909840026",
       "pais": "Colombia",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
-    },
-    {
-      "empresa_id": "1203",
-      "nombre_empresa": "BUK CHILE",
-      "rut": "901380344",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
       "usuarios_incentivados": 10.0
     },
@@ -6394,14 +6384,14 @@
       "usuarios_incentivados": 10.0
     },
     {
-      "empresa_id": "45",
-      "nombre_empresa": "ALADIAH",
-      "rut": "20605043471",
-      "pais": "Perú",
+      "empresa_id": "1203",
+      "nombre_empresa": "BUK CHILE",
+      "rut": "901380344",
+      "pais": "Colombia",
       "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1109",
