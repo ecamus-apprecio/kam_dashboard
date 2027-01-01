@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:16:08.622272+00:00",
+  "generated_at": "2027-01-01T06:06:26.151918+00:00",
   "tickets_sin_asignar": [
     {
       "empresa_id": "620",
@@ -1254,7 +1254,7 @@
     {
       "empresa_id": "894",
       "nombre_empresa": "CODELPA PERU S.A.C.",
-      "rut": "20.548.977.585",
+      "rut": "20548977585",
       "pais": "Perú",
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
@@ -2145,16 +2145,6 @@
       "empresa_id": "98",
       "nombre_empresa": "Bonda Peru",
       "rut": "20609428253",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "count": 2
-    },
-    {
-      "empresa_id": "71",
-      "nombre_empresa": "EVALUAR",
-      "rut": "1792213495001",
       "pais": "Ecuador",
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
@@ -3192,16 +3182,6 @@
       "count": 1
     },
     {
-      "empresa_id": "1172",
-      "nombre_empresa": "PUBLIGAL",
-      "rut": "36620151",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "count": 1
-    },
-    {
       "empresa_id": "1218",
       "nombre_empresa": "LIDERA CENTRO DE ENTRENAMIENTO SAS",
       "rut": "9018945829",
@@ -3992,6 +3972,16 @@
       "count": 1
     },
     {
+      "empresa_id": "71",
+      "nombre_empresa": "EVALUAR",
+      "rut": "1792213495001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "count": 1
+    },
+    {
       "empresa_id": "100",
       "nombre_empresa": "DKT Ecuador",
       "rut": "1792748321001",
@@ -4301,7 +4291,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "sgajardo@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2739.0
+      "usuarios_incentivados": 5478.0
     },
     {
       "empresa_id": "3",
@@ -4311,7 +4301,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 2000.0
+      "usuarios_incentivados": 4001.0
     },
     {
       "empresa_id": "343",
@@ -4321,7 +4311,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1896.0
+      "usuarios_incentivados": 3812.0
     },
     {
       "empresa_id": "279",
@@ -4331,7 +4321,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1713.0
+      "usuarios_incentivados": 3709.0
     },
     {
       "empresa_id": "1",
@@ -4341,7 +4331,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1599.0
+      "usuarios_incentivados": 3200.0
     },
     {
       "empresa_id": "1772",
@@ -4351,7 +4341,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1530.0
+      "usuarios_incentivados": 3060.0
     },
     {
       "empresa_id": "1792",
@@ -4361,7 +4351,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1171.0
+      "usuarios_incentivados": 2342.0
     },
     {
       "empresa_id": "620",
@@ -4371,7 +4361,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 988.0
+      "usuarios_incentivados": 1976.0
     },
     {
       "empresa_id": "1802",
@@ -4381,7 +4371,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 907.0
+      "usuarios_incentivados": 1814.0
     },
     {
       "empresa_id": "234",
@@ -4391,7 +4381,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 843.0
+      "usuarios_incentivados": 1686.0
     },
     {
       "empresa_id": "1528",
@@ -4401,7 +4391,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 604.0
+      "usuarios_incentivados": 1208.0
     },
     {
       "empresa_id": "1794",
@@ -4411,7 +4401,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 550.0
+      "usuarios_incentivados": 1100.0
     },
     {
       "empresa_id": "1786",
@@ -4421,7 +4411,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 535.0
+      "usuarios_incentivados": 1070.0
     },
     {
       "empresa_id": "1074",
@@ -4431,7 +4421,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 519.0
+      "usuarios_incentivados": 1038.0
     },
     {
       "empresa_id": "434",
@@ -4441,7 +4431,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 499.0
+      "usuarios_incentivados": 998.0
     },
     {
       "empresa_id": "1845",
@@ -4451,7 +4441,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 471.0
+      "usuarios_incentivados": 942.0
     },
     {
       "empresa_id": "60",
@@ -4461,7 +4451,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 471.0
+      "usuarios_incentivados": 942.0
     },
     {
       "empresa_id": "1638",
@@ -4471,7 +4461,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 462.0
+      "usuarios_incentivados": 924.0
     },
     {
       "empresa_id": "1768",
@@ -4481,7 +4471,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 461.0
+      "usuarios_incentivados": 922.0
     },
     {
       "empresa_id": "505",
@@ -4491,7 +4481,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 448.0
+      "usuarios_incentivados": 898.0
     },
     {
       "empresa_id": "1495",
@@ -4501,7 +4491,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 442.0
+      "usuarios_incentivados": 884.0
     },
     {
       "empresa_id": "1209",
@@ -4511,7 +4501,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 347.0
+      "usuarios_incentivados": 694.0
     },
     {
       "empresa_id": "938",
@@ -4521,7 +4511,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 343.0
+      "usuarios_incentivados": 686.0
     },
     {
       "empresa_id": "165",
@@ -4531,7 +4521,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 340.0
+      "usuarios_incentivados": 680.0
     },
     {
       "empresa_id": "1846",
@@ -4541,7 +4531,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 320.0
+      "usuarios_incentivados": 640.0
     },
     {
       "empresa_id": "686",
@@ -4551,7 +4541,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 319.0
+      "usuarios_incentivados": 638.0
     },
     {
       "empresa_id": "114",
@@ -4561,7 +4551,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 311.0
+      "usuarios_incentivados": 622.0
     },
     {
       "empresa_id": "1651",
@@ -4571,7 +4561,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 309.0
+      "usuarios_incentivados": 618.0
     },
     {
       "empresa_id": "821",
@@ -4581,7 +4571,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 269.0
+      "usuarios_incentivados": 538.0
     },
     {
       "empresa_id": "598",
@@ -4591,7 +4581,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 266.0
+      "usuarios_incentivados": 532.0
     },
     {
       "empresa_id": "1035",
@@ -4601,7 +4591,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 257.0
+      "usuarios_incentivados": 514.0
     },
     {
       "empresa_id": "2021",
@@ -4611,7 +4601,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 257.0
+      "usuarios_incentivados": 514.0
     },
     {
       "empresa_id": "1776",
@@ -4621,7 +4611,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 249.0
+      "usuarios_incentivados": 498.0
     },
     {
       "empresa_id": "1202",
@@ -4631,7 +4621,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 242.0
+      "usuarios_incentivados": 484.0
     },
     {
       "empresa_id": "1770",
@@ -4641,7 +4631,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 240.0
+      "usuarios_incentivados": 480.0
     },
     {
       "empresa_id": "1124",
@@ -4651,7 +4641,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 228.0
+      "usuarios_incentivados": 456.0
     },
     {
       "empresa_id": "1362",
@@ -4661,7 +4651,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 228.0
+      "usuarios_incentivados": 456.0
     },
     {
       "empresa_id": "2084",
@@ -4671,7 +4661,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 227.0
+      "usuarios_incentivados": 454.0
     },
     {
       "empresa_id": "889",
@@ -4681,7 +4671,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 227.0
+      "usuarios_incentivados": 454.0
     },
     {
       "empresa_id": "1493",
@@ -4691,7 +4681,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 224.0
+      "usuarios_incentivados": 448.0
     },
     {
       "empresa_id": "359",
@@ -4701,7 +4691,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 199.0
+      "usuarios_incentivados": 398.0
     },
     {
       "empresa_id": "104",
@@ -4711,7 +4701,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 192.0
+      "usuarios_incentivados": 384.0
     },
     {
       "empresa_id": "895",
@@ -4721,7 +4711,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 191.0
+      "usuarios_incentivados": 382.0
     },
     {
       "empresa_id": "1679",
@@ -4731,7 +4721,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 183.0
+      "usuarios_incentivados": 366.0
     },
     {
       "empresa_id": "2092",
@@ -4741,7 +4731,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 174.0
+      "usuarios_incentivados": 348.0
     },
     {
       "empresa_id": "2031",
@@ -4751,7 +4741,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 172.0
+      "usuarios_incentivados": 344.0
     },
     {
       "empresa_id": "1368",
@@ -4761,7 +4751,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 162.0
+      "usuarios_incentivados": 324.0
     },
     {
       "empresa_id": "281",
@@ -4771,7 +4761,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 134.0
+      "usuarios_incentivados": 268.0
     },
     {
       "empresa_id": "788",
@@ -4781,7 +4771,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 129.0
+      "usuarios_incentivados": 258.0
     },
     {
       "empresa_id": "1954",
@@ -4791,7 +4781,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 127.0
+      "usuarios_incentivados": 254.0
     },
     {
       "empresa_id": "861",
@@ -4801,7 +4791,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 124.0
+      "usuarios_incentivados": 248.0
     },
     {
       "empresa_id": "1725",
@@ -4811,7 +4801,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 123.0
+      "usuarios_incentivados": 246.0
     },
     {
       "empresa_id": "1112",
@@ -4821,7 +4811,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 122.0
+      "usuarios_incentivados": 244.0
     },
     {
       "empresa_id": "79",
@@ -4831,7 +4821,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 121.0
+      "usuarios_incentivados": 242.0
     },
     {
       "empresa_id": "849",
@@ -4841,7 +4831,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "ljamasmie@app",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 115.0
+      "usuarios_incentivados": 230.0
     },
     {
       "empresa_id": "261",
@@ -4851,7 +4841,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 112.0
+      "usuarios_incentivados": 224.0
     },
     {
       "empresa_id": "894",
@@ -4861,7 +4851,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 109.0
+      "usuarios_incentivados": 218.0
     },
     {
       "empresa_id": "1603",
@@ -4871,7 +4861,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 100.0
+      "usuarios_incentivados": 200.0
     },
     {
       "empresa_id": "1567",
@@ -4881,7 +4871,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 96.0
+      "usuarios_incentivados": 192.0
     },
     {
       "empresa_id": "1759",
@@ -4891,7 +4881,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 91.0
+      "usuarios_incentivados": 182.0
     },
     {
       "empresa_id": "1102",
@@ -4901,7 +4891,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 90.0
+      "usuarios_incentivados": 180.0
     },
     {
       "empresa_id": "1057",
@@ -4911,7 +4901,17 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 90.0
+      "usuarios_incentivados": 180.0
+    },
+    {
+      "empresa_id": "285",
+      "nombre_empresa": "CONSOLIDACION LOGISTICA E INMOBILIARIA S.A. de C.V",
+      "rut": "CLI980629266",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 180.0
     },
     {
       "empresa_id": "89",
@@ -4921,7 +4921,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 87.0
+      "usuarios_incentivados": 174.0
     },
     {
       "empresa_id": "1748",
@@ -4931,7 +4931,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 86.0
+      "usuarios_incentivados": 172.0
     },
     {
       "empresa_id": "1758",
@@ -4941,7 +4941,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 74.0
+      "usuarios_incentivados": 148.0
     },
     {
       "empresa_id": "398",
@@ -4951,7 +4951,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 73.0
+      "usuarios_incentivados": 146.0
     },
     {
       "empresa_id": "1777",
@@ -4961,7 +4961,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 70.0
+      "usuarios_incentivados": 140.0
     },
     {
       "empresa_id": "278",
@@ -4971,7 +4971,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 69.0
+      "usuarios_incentivados": 138.0
     },
     {
       "empresa_id": "754",
@@ -4981,7 +4981,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 67.0
+      "usuarios_incentivados": 134.0
     },
     {
       "empresa_id": "2054",
@@ -4991,7 +4991,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 65.0
+      "usuarios_incentivados": 130.0
     },
     {
       "empresa_id": "2009",
@@ -5001,7 +5001,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 63.0
+      "usuarios_incentivados": 126.0
     },
     {
       "empresa_id": "1334",
@@ -5011,7 +5011,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 63.0
+      "usuarios_incentivados": 126.0
     },
     {
       "empresa_id": "1828",
@@ -5021,7 +5021,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 62.0
+      "usuarios_incentivados": 124.0
     },
     {
       "empresa_id": "1325",
@@ -5031,7 +5031,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 61.0
+      "usuarios_incentivados": 122.0
     },
     {
       "empresa_id": "1153",
@@ -5041,7 +5041,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 59.0
+      "usuarios_incentivados": 118.0
     },
     {
       "empresa_id": "893",
@@ -5051,7 +5051,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 58.0
+      "usuarios_incentivados": 116.0
     },
     {
       "empresa_id": "907",
@@ -5061,7 +5061,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 57.0
+      "usuarios_incentivados": 114.0
     },
     {
       "empresa_id": "1364",
@@ -5071,7 +5071,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 56.0
+      "usuarios_incentivados": 112.0
     },
     {
       "empresa_id": "1814",
@@ -5081,7 +5081,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 55.0
+      "usuarios_incentivados": 110.0
     },
     {
       "empresa_id": "1407",
@@ -5091,7 +5091,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 53.0
+      "usuarios_incentivados": 106.0
     },
     {
       "empresa_id": "2106",
@@ -5101,7 +5101,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 51.0
+      "usuarios_incentivados": 102.0
     },
     {
       "empresa_id": "1052",
@@ -5111,7 +5111,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 51.0
+      "usuarios_incentivados": 102.0
     },
     {
       "empresa_id": "1657",
@@ -5121,7 +5121,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 51.0
+      "usuarios_incentivados": 102.0
     },
     {
       "empresa_id": "746",
@@ -5131,7 +5131,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 50.0
+      "usuarios_incentivados": 100.0
     },
     {
       "empresa_id": "2004",
@@ -5141,7 +5141,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 48.0
+      "usuarios_incentivados": 96.0
     },
     {
       "empresa_id": "1746",
@@ -5151,7 +5151,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 48.0
+      "usuarios_incentivados": 96.0
     },
     {
       "empresa_id": "1531",
@@ -5161,7 +5161,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 47.0
+      "usuarios_incentivados": 94.0
     },
     {
       "empresa_id": "1733",
@@ -5171,7 +5171,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 47.0
+      "usuarios_incentivados": 94.0
     },
     {
       "empresa_id": "2033",
@@ -5181,7 +5181,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 46.0
+      "usuarios_incentivados": 92.0
     },
     {
       "empresa_id": "275",
@@ -5191,7 +5191,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 46.0
+      "usuarios_incentivados": 92.0
     },
     {
       "empresa_id": "1452",
@@ -5201,7 +5201,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 45.0
+      "usuarios_incentivados": 90.0
     },
     {
       "empresa_id": "2098",
@@ -5211,7 +5211,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 44.0
+      "usuarios_incentivados": 88.0
     },
     {
       "empresa_id": "88",
@@ -5221,7 +5221,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 44.0
+      "usuarios_incentivados": 88.0
     },
     {
       "empresa_id": "1343",
@@ -5231,7 +5231,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 43.0
+      "usuarios_incentivados": 86.0
     },
     {
       "empresa_id": "15",
@@ -5241,7 +5241,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 43.0
+      "usuarios_incentivados": 86.0
     },
     {
       "empresa_id": "23",
@@ -5251,7 +5251,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "cbocanegra@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 42.0
+      "usuarios_incentivados": 84.0
     },
     {
       "empresa_id": "1113",
@@ -5261,7 +5261,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 41.0
+      "usuarios_incentivados": 82.0
     },
     {
       "empresa_id": "1115",
@@ -5271,7 +5271,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 41.0
+      "usuarios_incentivados": 82.0
     },
     {
       "empresa_id": "1419",
@@ -5281,7 +5281,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 41.0
+      "usuarios_incentivados": 82.0
     },
     {
       "empresa_id": "290",
@@ -5291,7 +5291,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 41.0
+      "usuarios_incentivados": 82.0
     },
     {
       "empresa_id": "1943",
@@ -5301,7 +5301,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 40.0
+      "usuarios_incentivados": 80.0
     },
     {
       "empresa_id": "901",
@@ -5311,7 +5311,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 39.0
+      "usuarios_incentivados": 78.0
     },
     {
       "empresa_id": "210",
@@ -5321,7 +5321,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 39.0
+      "usuarios_incentivados": 78.0
     },
     {
       "empresa_id": "262",
@@ -5331,7 +5331,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 38.0
+      "usuarios_incentivados": 76.0
     },
     {
       "empresa_id": "1692",
@@ -5341,7 +5341,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 37.0
+      "usuarios_incentivados": 74.0
     },
     {
       "empresa_id": "121",
@@ -5351,7 +5351,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 36.0
+      "usuarios_incentivados": 72.0
     },
     {
       "empresa_id": "1469",
@@ -5361,7 +5361,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 35.0
+      "usuarios_incentivados": 70.0
     },
     {
       "empresa_id": "1572",
@@ -5371,7 +5371,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 35.0
+      "usuarios_incentivados": 70.0
     },
     {
       "empresa_id": "1817",
@@ -5381,87 +5381,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 35.0
-    },
-    {
-      "empresa_id": "1754",
-      "nombre_empresa": "Americar",
-      "rut": "76414568-2",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "2051",
-      "nombre_empresa": "Ventus",
-      "rut": "99522260-4",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "1061",
-      "nombre_empresa": "EXPERTIA CAPITAL GROUP S.A.C.",
-      "rut": "20537563363",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "320",
-      "nombre_empresa": "ENTEL - INNOVACIÓN",
-      "rut": "20106897914",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "1550",
-      "nombre_empresa": "SOLVO S.A.S",
-      "rut": "901180401",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 34.0
-    },
-    {
-      "empresa_id": "1719",
-      "nombre_empresa": "LABYES DE COLOMBIA S.A.S",
-      "rut": "9017627116",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "BDM",
-      "usuarios_incentivados": 33.0
-    },
-    {
-      "empresa_id": "63",
-      "nombre_empresa": "LEAN SOLUTIONS GROUP S.A.S.",
-      "rut": "0993375303001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 32.0
-    },
-    {
-      "empresa_id": "72",
-      "nombre_empresa": "GENFAR DEL ECUADOR S.A.S.",
-      "rut": "1793197944001",
-      "pais": "Ecuador",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": null,
-      "usuarios_incentivados": 31.0
+      "usuarios_incentivados": 70.0
     },
     {
       "empresa_id": "1589",
@@ -5471,7 +5391,87 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 30.0
+      "usuarios_incentivados": 69.0
+    },
+    {
+      "empresa_id": "1754",
+      "nombre_empresa": "Americar",
+      "rut": "76414568-2",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 68.0
+    },
+    {
+      "empresa_id": "2051",
+      "nombre_empresa": "Ventus",
+      "rut": "99522260-4",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 68.0
+    },
+    {
+      "empresa_id": "1061",
+      "nombre_empresa": "EXPERTIA CAPITAL GROUP S.A.C.",
+      "rut": "20537563363",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 68.0
+    },
+    {
+      "empresa_id": "320",
+      "nombre_empresa": "ENTEL - INNOVACIÓN",
+      "rut": "20106897914",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 68.0
+    },
+    {
+      "empresa_id": "1550",
+      "nombre_empresa": "SOLVO S.A.S",
+      "rut": "901180401",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 68.0
+    },
+    {
+      "empresa_id": "1719",
+      "nombre_empresa": "LABYES DE COLOMBIA S.A.S",
+      "rut": "9017627116",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "BDM",
+      "usuarios_incentivados": 66.0
+    },
+    {
+      "empresa_id": "63",
+      "nombre_empresa": "LEAN SOLUTIONS GROUP S.A.S.",
+      "rut": "0993375303001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "usuarios_incentivados": 64.0
+    },
+    {
+      "empresa_id": "72",
+      "nombre_empresa": "GENFAR DEL ECUADOR S.A.S.",
+      "rut": "1793197944001",
+      "pais": "Ecuador",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": null,
+      "usuarios_incentivados": 62.0
     },
     {
       "empresa_id": "1669",
@@ -5481,7 +5481,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 30.0
+      "usuarios_incentivados": 60.0
     },
     {
       "empresa_id": "86",
@@ -5491,7 +5491,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 30.0
+      "usuarios_incentivados": 60.0
     },
     {
       "empresa_id": "2075",
@@ -5501,7 +5501,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 29.0
+      "usuarios_incentivados": 58.0
     },
     {
       "empresa_id": "284",
@@ -5511,7 +5511,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 29.0
+      "usuarios_incentivados": 58.0
     },
     {
       "empresa_id": "2045",
@@ -5521,7 +5521,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 28.0
+      "usuarios_incentivados": 56.0
     },
     {
       "empresa_id": "2091",
@@ -5531,7 +5531,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 28.0
+      "usuarios_incentivados": 56.0
     },
     {
       "empresa_id": "1742",
@@ -5541,7 +5541,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 28.0
+      "usuarios_incentivados": 56.0
     },
     {
       "empresa_id": "1745",
@@ -5551,7 +5551,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 28.0
+      "usuarios_incentivados": 56.0
     },
     {
       "empresa_id": "263",
@@ -5561,7 +5561,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 28.0
+      "usuarios_incentivados": 56.0
     },
     {
       "empresa_id": "2067",
@@ -5571,7 +5571,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 27.0
+      "usuarios_incentivados": 54.0
     },
     {
       "empresa_id": "267",
@@ -5581,7 +5581,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 27.0
+      "usuarios_incentivados": 54.0
     },
     {
       "empresa_id": "1547",
@@ -5591,7 +5591,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 26.0
+      "usuarios_incentivados": 52.0
     },
     {
       "empresa_id": "1889",
@@ -5601,7 +5601,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 25.0
+      "usuarios_incentivados": 50.0
     },
     {
       "empresa_id": "430",
@@ -5611,7 +5611,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 25.0
+      "usuarios_incentivados": 50.0
     },
     {
       "empresa_id": "1546",
@@ -5621,7 +5621,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 25.0
+      "usuarios_incentivados": 50.0
     },
     {
       "empresa_id": "2061",
@@ -5631,7 +5631,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 24.0
+      "usuarios_incentivados": 48.0
     },
     {
       "empresa_id": "888",
@@ -5641,7 +5641,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 24.0
+      "usuarios_incentivados": 48.0
     },
     {
       "empresa_id": "1255",
@@ -5651,7 +5651,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 24.0
+      "usuarios_incentivados": 48.0
     },
     {
       "empresa_id": "1840",
@@ -5661,7 +5661,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 24.0
+      "usuarios_incentivados": 48.0
     },
     {
       "empresa_id": "1453",
@@ -5671,7 +5671,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 23.0
+      "usuarios_incentivados": 46.0
     },
     {
       "empresa_id": "1658",
@@ -5681,7 +5681,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 23.0
+      "usuarios_incentivados": 46.0
     },
     {
       "empresa_id": "1829",
@@ -5691,7 +5691,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 23.0
+      "usuarios_incentivados": 46.0
     },
     {
       "empresa_id": "226",
@@ -5701,7 +5701,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 23.0
+      "usuarios_incentivados": 46.0
     },
     {
       "empresa_id": "1436",
@@ -5711,7 +5711,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "aavila@apprecio.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 22.0
+      "usuarios_incentivados": 44.0
     },
     {
       "empresa_id": "1761",
@@ -5721,7 +5721,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 22.0
+      "usuarios_incentivados": 44.0
     },
     {
       "empresa_id": "1553",
@@ -5731,7 +5731,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 21.0
+      "usuarios_incentivados": 42.0
     },
     {
       "empresa_id": "1717",
@@ -5741,7 +5741,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 21.0
+      "usuarios_incentivados": 42.0
     },
     {
       "empresa_id": "247",
@@ -5751,7 +5751,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 21.0
+      "usuarios_incentivados": 42.0
     },
     {
       "empresa_id": "2043",
@@ -5761,7 +5761,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1062",
@@ -5771,7 +5771,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "855",
@@ -5781,7 +5781,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1447",
@@ -5791,7 +5791,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1583",
@@ -5801,7 +5801,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1663",
@@ -5811,7 +5811,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1720",
@@ -5821,7 +5821,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 20.0
+      "usuarios_incentivados": 40.0
     },
     {
       "empresa_id": "1958",
@@ -5831,7 +5831,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "2044",
@@ -5841,7 +5841,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "2096",
@@ -5851,7 +5851,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "758",
@@ -5861,7 +5861,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "1118",
@@ -5871,7 +5871,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "1753",
@@ -5881,7 +5881,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "1769",
@@ -5891,7 +5891,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "269",
@@ -5901,7 +5901,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 19.0
+      "usuarios_incentivados": 38.0
     },
     {
       "empresa_id": "2063",
@@ -5911,7 +5911,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 18.0
+      "usuarios_incentivados": 36.0
     },
     {
       "empresa_id": "1727",
@@ -5921,7 +5921,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 18.0
+      "usuarios_incentivados": 36.0
     },
     {
       "empresa_id": "235",
@@ -5931,7 +5931,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 18.0
+      "usuarios_incentivados": 36.0
     },
     {
       "empresa_id": "850",
@@ -5941,7 +5941,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "msernaque@",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 17.0
+      "usuarios_incentivados": 34.0
     },
     {
       "empresa_id": "1141",
@@ -5951,7 +5951,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 17.0
+      "usuarios_incentivados": 34.0
     },
     {
       "empresa_id": "1444",
@@ -5961,7 +5961,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 17.0
+      "usuarios_incentivados": 34.0
     },
     {
       "empresa_id": "1726",
@@ -5971,7 +5971,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 17.0
+      "usuarios_incentivados": 34.0
     },
     {
       "empresa_id": "230",
@@ -5981,7 +5981,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 17.0
+      "usuarios_incentivados": 34.0
     },
     {
       "empresa_id": "2088",
@@ -5991,7 +5991,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "881",
@@ -6001,7 +6001,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1122",
@@ -6011,7 +6011,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1409",
@@ -6021,7 +6021,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1501",
@@ -6031,7 +6031,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1642",
@@ -6041,7 +6041,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1855",
@@ -6051,7 +6051,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "22",
@@ -6061,7 +6061,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "cbocanegra@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 16.0
+      "usuarios_incentivados": 32.0
     },
     {
       "empresa_id": "1581",
@@ -6071,7 +6071,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 15.0
+      "usuarios_incentivados": 30.0
     },
     {
       "empresa_id": "1500",
@@ -6081,7 +6081,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 15.0
+      "usuarios_incentivados": 30.0
     },
     {
       "empresa_id": "1681",
@@ -6091,7 +6091,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 15.0
+      "usuarios_incentivados": 30.0
     },
     {
       "empresa_id": "1744",
@@ -6101,7 +6101,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 14.0
+      "usuarios_incentivados": 28.0
     },
     {
       "empresa_id": "1625",
@@ -6111,7 +6111,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 14.0
+      "usuarios_incentivados": 28.0
     },
     {
       "empresa_id": "1731",
@@ -6121,7 +6121,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 14.0
+      "usuarios_incentivados": 28.0
     },
     {
       "empresa_id": "1812",
@@ -6131,7 +6131,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 14.0
+      "usuarios_incentivados": 28.0
     },
     {
       "empresa_id": "240",
@@ -6141,7 +6141,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 14.0
+      "usuarios_incentivados": 28.0
     },
     {
       "empresa_id": "2005",
@@ -6151,7 +6151,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "1536",
@@ -6161,7 +6161,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "1698",
@@ -6171,7 +6171,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "1849",
@@ -6181,7 +6181,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "663",
@@ -6191,7 +6191,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "232",
@@ -6201,7 +6201,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 13.0
+      "usuarios_incentivados": 26.0
     },
     {
       "empresa_id": "1957",
@@ -6211,7 +6211,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "2029",
@@ -6221,7 +6221,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "2034",
@@ -6231,7 +6231,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "2095",
@@ -6241,7 +6241,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "824",
@@ -6251,7 +6251,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "1324",
@@ -6261,7 +6261,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "1466",
@@ -6271,7 +6271,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "1556",
@@ -6281,7 +6281,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 12.0
+      "usuarios_incentivados": 24.0
     },
     {
       "empresa_id": "2019",
@@ -6291,7 +6291,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 11.0
+      "usuarios_incentivados": 22.0
     },
     {
       "empresa_id": "45",
@@ -6301,7 +6301,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 11.0
+      "usuarios_incentivados": 22.0
     },
     {
       "empresa_id": "1535",
@@ -6311,7 +6311,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 11.0
+      "usuarios_incentivados": 22.0
     },
     {
       "empresa_id": "68",
@@ -6321,7 +6321,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 11.0
+      "usuarios_incentivados": 22.0
     },
     {
       "empresa_id": "1839",
@@ -6331,7 +6331,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "2017",
@@ -6341,7 +6341,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "2064",
@@ -6351,7 +6351,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "2108",
@@ -6361,7 +6361,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "866",
@@ -6371,7 +6371,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "937",
@@ -6381,7 +6381,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "842",
@@ -6391,7 +6391,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "1660",
@@ -6401,7 +6401,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "1503",
@@ -6411,7 +6411,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "1835",
@@ -6421,7 +6421,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "1203",
@@ -6431,7 +6431,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 10.0
+      "usuarios_incentivados": 20.0
     },
     {
       "empresa_id": "1109",
@@ -6441,7 +6441,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "999",
@@ -6451,7 +6451,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "1411",
@@ -6461,7 +6461,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "1779",
@@ -6471,7 +6471,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "1791",
@@ -6481,7 +6481,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "1801",
@@ -6491,7 +6491,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "117",
@@ -6501,7 +6501,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": null,
-      "usuarios_incentivados": 9.0
+      "usuarios_incentivados": 18.0
     },
     {
       "empresa_id": "1956",
@@ -6511,7 +6511,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "2018",
@@ -6521,7 +6521,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1111",
@@ -6531,7 +6531,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1119",
@@ -6541,7 +6541,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1121",
@@ -6551,7 +6551,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1637",
@@ -6561,7 +6561,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1831",
@@ -6571,7 +6571,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "1841",
@@ -6581,7 +6581,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 8.0
+      "usuarios_incentivados": 16.0
     },
     {
       "empresa_id": "2003",
@@ -6591,7 +6591,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "2006",
@@ -6601,7 +6601,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1133",
@@ -6611,7 +6611,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1552",
@@ -6621,7 +6621,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1303",
@@ -6631,7 +6631,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1443",
@@ -6641,7 +6641,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1591",
@@ -6651,7 +6651,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "1833",
@@ -6661,7 +6661,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "998",
@@ -6671,7 +6671,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 7.0
+      "usuarios_incentivados": 14.0
     },
     {
       "empresa_id": "2039",
@@ -6681,7 +6681,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 13.0
     },
     {
       "empresa_id": "550",
@@ -6691,7 +6691,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1940",
@@ -6701,7 +6701,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "830",
@@ -6711,7 +6711,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1046",
@@ -6721,7 +6721,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1128",
@@ -6731,7 +6731,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1668",
@@ -6741,7 +6741,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1689",
@@ -6751,7 +6751,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1789",
@@ -6761,7 +6761,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1140",
@@ -6771,7 +6771,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "268",
@@ -6781,7 +6781,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "271",
@@ -6791,7 +6791,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 6.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "272",
@@ -6801,67 +6801,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 6.0
-    },
-    {
-      "empresa_id": "2020",
-      "nombre_empresa": "MALLORCAUTOS",
-      "rut": "77271121-2",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "2030",
-      "nombre_empresa": "PACIFIC NUTRITION",
-      "rut": "76290153-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "2040",
-      "nombre_empresa": "SPV Educamos Chile SPA",
-      "rut": "78083565-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "2089",
-      "nombre_empresa": "IA Diez SpA",
-      "rut": "78439099-3",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "2101",
-      "nombre_empresa": "MERIDIANO CERO SPA",
-      "rut": "78478162-3",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
-    },
-    {
-      "empresa_id": "690",
-      "nombre_empresa": "TM Gestion inmobiliaria",
-      "rut": "20549790373",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 12.0
     },
     {
       "empresa_id": "1101",
@@ -6871,7 +6811,67 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 11.0
+    },
+    {
+      "empresa_id": "2020",
+      "nombre_empresa": "MALLORCAUTOS",
+      "rut": "77271121-2",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "2030",
+      "nombre_empresa": "PACIFIC NUTRITION",
+      "rut": "76290153-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "2040",
+      "nombre_empresa": "SPV Educamos Chile SPA",
+      "rut": "78083565-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "2089",
+      "nombre_empresa": "IA Diez SpA",
+      "rut": "78439099-3",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "2101",
+      "nombre_empresa": "MERIDIANO CERO SPA",
+      "rut": "78478162-3",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
+    },
+    {
+      "empresa_id": "690",
+      "nombre_empresa": "TM Gestion inmobiliaria",
+      "rut": "20549790373",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1116",
@@ -6881,7 +6881,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1134",
@@ -6891,7 +6891,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1573",
@@ -6901,7 +6901,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1732",
@@ -6911,7 +6911,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1750",
@@ -6921,7 +6921,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "294",
@@ -6931,7 +6931,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 5.0
+      "usuarios_incentivados": 10.0
     },
     {
       "empresa_id": "1736",
@@ -6941,7 +6941,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1955",
@@ -6951,7 +6951,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1975",
@@ -6961,7 +6961,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "2042",
@@ -6971,7 +6971,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "2050",
@@ -6981,7 +6981,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "2062",
@@ -6991,7 +6991,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "2107",
@@ -7001,7 +7001,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1560",
@@ -7011,7 +7011,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "64",
@@ -7021,7 +7021,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "859",
@@ -7031,7 +7031,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "912",
@@ -7041,7 +7041,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1056",
@@ -7051,7 +7051,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1408",
@@ -7061,7 +7061,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jvalencia@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1539",
@@ -7071,7 +7071,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1684",
@@ -7081,7 +7081,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1687",
@@ -7091,7 +7091,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 4.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "229",
@@ -7101,357 +7101,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 4.0
-    },
-    {
-      "empresa_id": "2079",
-      "nombre_empresa": "ASESORIA JURIDICA E INVERSIONES LEXIUS CHILE SPA (",
-      "rut": "77858351-8",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "2087",
-      "nombre_empresa": "J Y R AUTOS SPA",
-      "rut": "76543569-2",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "2100",
-      "nombre_empresa": "MOVILOGIX TRANSPORTE Y LOGISTICA",
-      "rut": "78070783-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "836",
-      "nombre_empresa": "Sociedad Gestora de Fondos de Inversión Salkantay",
-      "rut": "20553519617",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "882",
-      "nombre_empresa": "RUTACA PERU",
-      "rut": "20601432472",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "883",
-      "nombre_empresa": "DROGUERIA IMOFAR",
-      "rut": "20601396123",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "885",
-      "nombre_empresa": "DROGUERIA CADILLO",
-      "rut": "20392764373",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1006",
-      "nombre_empresa": "CORRIENTE - ZEGEL",
-      "rut": "20553617627",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1131",
-      "nombre_empresa": "BRAVOSOFT S.A.C",
-      "rut": "20616173759",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1545",
-      "nombre_empresa": "NIDDO HOLDING SAS.",
-      "rut": "902039096",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1653",
-      "nombre_empresa": "JN PUBLICIDAD Y MONTAJES S.A.S",
-      "rut": "9017013864",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1747",
-      "nombre_empresa": "GLOBAL TRADING & ELECTRONIC EQUIPMENT SAS",
-      "rut": "9014537934",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1795",
-      "nombre_empresa": "ATOMIC KITCHENS S.A.S.",
-      "rut": "9019951392",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1842",
-      "nombre_empresa": "TVGROUP COLOMBIA S A S",
-      "rut": "9008737971",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "270",
-      "nombre_empresa": "XTRA",
-      "rut": "XCN6707142Q7",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "293",
-      "nombre_empresa": "REPRSENTACIONES LABIN MEXICO, S.A. DE C.V.",
-      "rut": "RLM930604PL6",
-      "pais": "México",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 3.0
-    },
-    {
-      "empresa_id": "1953",
-      "nombre_empresa": "COMERCIAL BRAVO Y MARTINEZ",
-      "rut": "76849210-7",
-      "pais": "Chile",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "2047",
-      "nombre_empresa": "Servinformación",
-      "rut": "59245020-8",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "2056",
-      "nombre_empresa": "GEOCOM S.A",
-      "rut": "99999999-9",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "2060",
-      "nombre_empresa": "Inversiones 2masociados spa",
-      "rut": "77394665-5",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "2097",
-      "nombre_empresa": "INMOBILIARIA FERMIN VIVACETA SPA",
-      "rut": "77565261-6",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "2099",
-      "nombre_empresa": "Fábrica Internacional de Lápices y Afines Chile Li",
-      "rut": "77462370-1",
-      "pais": "Chile",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "864",
-      "nombre_empresa": "GRUPO BESCA",
-      "rut": "20601420458",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "886",
-      "nombre_empresa": "JLI METROLOGY",
-      "rut": "20510675097",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "kli@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "902",
-      "nombre_empresa": "Prueba CHOCOLATES DE PERU",
-      "rut": "20514584789",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1129",
-      "nombre_empresa": "PROAKTIO CONSULTORIA EMPRESARIAL S.A.C.",
-      "rut": "20603422521",
-      "pais": "Perú",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "841",
-      "nombre_empresa": "Digital itouch",
-      "rut": "20606282851",
-      "pais": "Perú",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dduran@app",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1315",
-      "nombre_empresa": "FUNDACION UNIVERSITARIA COLOMBO GERMANA",
-      "rut": "9004072221",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "650",
-      "nombre_empresa": "Latinoamericana de Seguridad Eléctrica SAS",
-      "rut": "9010731482",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "dindaburu@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1307",
-      "nombre_empresa": "FUNDACION EDUCATIVA DE INGLATERRA",
-      "rut": "8600238148",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "BDM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1416",
-      "nombre_empresa": "OMEGA TECHNOLOGIES SAS",
-      "rut": "9008930733",
-      "pais": "Colombia",
-      "motivo": "email_kam_no_esta_en_leyenda",
-      "email_kam_en_empresas": "jvalencia@dcanje.com",
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1561",
-      "nombre_empresa": "SERTRANSCO S.A.S.",
-      "rut": "9014046779",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1673",
-      "nombre_empresa": "NEXTBUSINESS COLOMBIA SAS",
-      "rut": "9013567312",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1677",
-      "nombre_empresa": "TERMINALES AUTOMOTRICES S.A.S EN REORGANIZACION",
-      "rut": "8300211001",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
-    },
-    {
-      "empresa_id": "1708",
-      "nombre_empresa": "Obvious Business SAS",
-      "rut": "9005683941",
-      "pais": "Colombia",
-      "motivo": "empresa_no_esta_en_hoja_empresas",
-      "email_kam_en_empresas": null,
-      "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 8.0
     },
     {
       "empresa_id": "1741",
@@ -7461,7 +7111,357 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 7.0
+    },
+    {
+      "empresa_id": "2079",
+      "nombre_empresa": "ASESORIA JURIDICA E INVERSIONES LEXIUS CHILE SPA (",
+      "rut": "77858351-8",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "2087",
+      "nombre_empresa": "J Y R AUTOS SPA",
+      "rut": "76543569-2",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "2100",
+      "nombre_empresa": "MOVILOGIX TRANSPORTE Y LOGISTICA",
+      "rut": "78070783-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "836",
+      "nombre_empresa": "Sociedad Gestora de Fondos de Inversión Salkantay",
+      "rut": "20553519617",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dduran@app",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "882",
+      "nombre_empresa": "RUTACA PERU",
+      "rut": "20601432472",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "883",
+      "nombre_empresa": "DROGUERIA IMOFAR",
+      "rut": "20601396123",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "885",
+      "nombre_empresa": "DROGUERIA CADILLO",
+      "rut": "20392764373",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1006",
+      "nombre_empresa": "CORRIENTE - ZEGEL",
+      "rut": "20553617627",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1131",
+      "nombre_empresa": "BRAVOSOFT S.A.C",
+      "rut": "20616173759",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1545",
+      "nombre_empresa": "NIDDO HOLDING SAS.",
+      "rut": "902039096",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1653",
+      "nombre_empresa": "JN PUBLICIDAD Y MONTAJES S.A.S",
+      "rut": "9017013864",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1747",
+      "nombre_empresa": "GLOBAL TRADING & ELECTRONIC EQUIPMENT SAS",
+      "rut": "9014537934",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1795",
+      "nombre_empresa": "ATOMIC KITCHENS S.A.S.",
+      "rut": "9019951392",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1842",
+      "nombre_empresa": "TVGROUP COLOMBIA S A S",
+      "rut": "9008737971",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "270",
+      "nombre_empresa": "XTRA",
+      "rut": "XCN6707142Q7",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "293",
+      "nombre_empresa": "REPRSENTACIONES LABIN MEXICO, S.A. DE C.V.",
+      "rut": "RLM930604PL6",
+      "pais": "México",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 6.0
+    },
+    {
+      "empresa_id": "1953",
+      "nombre_empresa": "COMERCIAL BRAVO Y MARTINEZ",
+      "rut": "76849210-7",
+      "pais": "Chile",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "alvaroagliati@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "2047",
+      "nombre_empresa": "Servinformación",
+      "rut": "59245020-8",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "2056",
+      "nombre_empresa": "GEOCOM S.A",
+      "rut": "99999999-9",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "2060",
+      "nombre_empresa": "Inversiones 2masociados spa",
+      "rut": "77394665-5",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "2097",
+      "nombre_empresa": "INMOBILIARIA FERMIN VIVACETA SPA",
+      "rut": "77565261-6",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "2099",
+      "nombre_empresa": "Fábrica Internacional de Lápices y Afines Chile Li",
+      "rut": "77462370-1",
+      "pais": "Chile",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "864",
+      "nombre_empresa": "GRUPO BESCA",
+      "rut": "20601420458",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "886",
+      "nombre_empresa": "JLI METROLOGY",
+      "rut": "20510675097",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "kli@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "902",
+      "nombre_empresa": "Prueba CHOCOLATES DE PERU",
+      "rut": "20514584789",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1129",
+      "nombre_empresa": "PROAKTIO CONSULTORIA EMPRESARIAL S.A.C.",
+      "rut": "20603422521",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "841",
+      "nombre_empresa": "Digital itouch",
+      "rut": "20606282851",
+      "pais": "Perú",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dduran@app",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1315",
+      "nombre_empresa": "FUNDACION UNIVERSITARIA COLOMBO GERMANA",
+      "rut": "9004072221",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "650",
+      "nombre_empresa": "Latinoamericana de Seguridad Eléctrica SAS",
+      "rut": "9010731482",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "dindaburu@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1307",
+      "nombre_empresa": "FUNDACION EDUCATIVA DE INGLATERRA",
+      "rut": "8600238148",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "BDM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1416",
+      "nombre_empresa": "OMEGA TECHNOLOGIES SAS",
+      "rut": "9008930733",
+      "pais": "Colombia",
+      "motivo": "email_kam_no_esta_en_leyenda",
+      "email_kam_en_empresas": "jvalencia@dcanje.com",
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1561",
+      "nombre_empresa": "SERTRANSCO S.A.S.",
+      "rut": "9014046779",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1673",
+      "nombre_empresa": "NEXTBUSINESS COLOMBIA SAS",
+      "rut": "9013567312",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1677",
+      "nombre_empresa": "TERMINALES AUTOMOTRICES S.A.S EN REORGANIZACION",
+      "rut": "8300211001",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
+    },
+    {
+      "empresa_id": "1708",
+      "nombre_empresa": "Obvious Business SAS",
+      "rut": "9005683941",
+      "pais": "Colombia",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "1012",
@@ -7471,7 +7471,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "BDM",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "71",
@@ -7481,7 +7481,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "116",
@@ -7491,7 +7491,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": null,
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "236",
@@ -7501,7 +7501,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "252",
@@ -7511,7 +7511,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "280",
@@ -7521,7 +7521,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 2.0
+      "usuarios_incentivados": 4.0
     },
     {
       "empresa_id": "562",
@@ -7531,7 +7531,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1515",
@@ -7541,7 +7541,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "alvaroagliati@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2049",
@@ -7551,7 +7551,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2055",
@@ -7561,7 +7561,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2073",
@@ -7571,7 +7571,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2082",
@@ -7581,7 +7581,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2083",
@@ -7591,7 +7591,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "2090",
@@ -7601,7 +7601,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "962",
@@ -7611,7 +7611,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "964",
@@ -7621,7 +7621,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1048",
@@ -7631,7 +7631,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "843",
@@ -7641,7 +7641,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dduran@app",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "896",
@@ -7651,7 +7651,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "917",
@@ -7661,7 +7661,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "943",
@@ -7671,7 +7671,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1018",
@@ -7681,7 +7681,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1078",
@@ -7691,7 +7691,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1110",
@@ -7701,7 +7701,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1114",
@@ -7711,7 +7711,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1120",
@@ -7721,7 +7721,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1126",
@@ -7731,7 +7731,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1130",
@@ -7741,7 +7741,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1132",
@@ -7751,7 +7751,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "221",
@@ -7761,7 +7761,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1571",
@@ -7771,7 +7771,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1811",
@@ -7781,7 +7781,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "801",
@@ -7791,7 +7791,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1225",
@@ -7801,7 +7801,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1562",
@@ -7811,7 +7811,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1568",
@@ -7821,7 +7821,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1570",
@@ -7831,7 +7831,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1701",
@@ -7841,7 +7841,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1712",
@@ -7851,7 +7851,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1723",
@@ -7861,7 +7861,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1756",
@@ -7871,7 +7871,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "1796",
@@ -7881,7 +7881,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "168",
@@ -7891,7 +7891,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "609",
@@ -7901,7 +7901,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "dindaburu@dcanje.com",
       "redistribuido_a": "KAM",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "106",
@@ -7911,7 +7911,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "kli@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "27",
@@ -7921,7 +7921,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "cbocanegra@dcanje.com",
       "redistribuido_a": null,
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "213",
@@ -7931,7 +7931,7 @@
       "motivo": "email_kam_no_esta_en_leyenda",
       "email_kam_en_empresas": "jtejada@dcanje.com",
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "254",
@@ -7941,7 +7941,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "259",
@@ -7951,7 +7951,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "277",
@@ -7961,7 +7961,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "282",
@@ -7971,7 +7971,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "283",
@@ -7981,7 +7981,7 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
-      "usuarios_incentivados": 1.0
+      "usuarios_incentivados": 2.0
     },
     {
       "empresa_id": "291",
@@ -7991,6 +7991,16 @@
       "motivo": "empresa_no_esta_en_hoja_empresas",
       "email_kam_en_empresas": null,
       "redistribuido_a": "Full Cycle",
+      "usuarios_incentivados": 2.0
+    },
+    {
+      "empresa_id": "994",
+      "nombre_empresa": "FAST PROVIDER PERU S.A.C.",
+      "rut": "20605615318",
+      "pais": "Perú",
+      "motivo": "empresa_no_esta_en_hoja_empresas",
+      "email_kam_en_empresas": null,
+      "redistribuido_a": "KAM",
       "usuarios_incentivados": 1.0
     }
   ],
